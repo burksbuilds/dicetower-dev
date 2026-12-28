@@ -1,0 +1,9 @@
+numpy>=1.26
+opencv-python-headless>=4.10
+pillow>=10.0
+pyyaml>=6.0
+tqdm>=4.66
+torch>=2.2
+onnx>=1.16
+onnxruntime>=1.17
+pytest>=8.0

@@ -1,0 +1,38 @@
+image:
+  width: 2592
+  height: 1944
+
+tray:
+  dark_value_max: 28
+  min_die_area: 12000
+  max_die_area: 90000
+  split_area_ratio: 1.45
+  min_fill: 0.42
+  max_aspect: 2.4
+
+crops:
+  size: 128
+  margin: 0.12
+
+model:
+  rank_classes: [d4, d6, d8, d10, d100, d12, d20]
+  unknown_rank: unknown
+  unknown_face: unknown
+
+inference:
+  rank_confidence_unknown: 0.45
+  face_confidence_unknown: 0.40
+  low_confidence: 0.55
+  glare_ratio: 0.08
+  stacked_area_ratio: 1.55
+  cocked_solidity_max: 0.86
+  providers: [CPUExecutionProvider]
+
+train:
+  seed: 7
+  batch_size: 32
+  epochs_rank: 12
+  epochs_face: 16
+  lr: 0.001
+  val_fraction: 0.2
+  synthetic_glare_prob: 0.5
