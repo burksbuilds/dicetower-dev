@@ -52,7 +52,7 @@ python scripts/train_stage2_face.py --raw "/path/to/04 Better Lens" --device cud
 python scripts/export_onnx.py
 ```
 
-CPU also works for a smoke run; drop `--device cuda`.
+CPU also works for a smoke run; drop `--device cuda`. Face training starts with a small rotation and widens to a full turn, so a real roll can land at any angle. The printed `best_val_acc_rotated` is the held-out score after those rotations. Rebuild the crop cache before retraining: each d100 sample group now leaves out the minority bottom-left die.
 
 ## Infer and evaluate
 

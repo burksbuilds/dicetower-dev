@@ -71,18 +71,39 @@ def rotate_bound(image_bgr: np.ndarray, angle_deg: float) -> np.ndarray:
 
 
 def rotate_square(image_bgr: np.ndarray, angle_deg: float) -> np.ndarray:
-    """Rotate clockwise in place and keep the original crop size."""
+    """Rotate a square crop clockwise and keep its size, aspect, and skew.
+
+    The crop is padded to its diagonal first, rotated by a rigid transform
+    (scale 1, no shear), then center-cropped back. Padding keeps die corners
+    that would otherwise swing outside the square. Because the transform is a
+    pure rotation, distances and angles inside the die stay the same.
+    """
     if abs(angle_deg) < 1e-3:
         return image_bgr
     height, width = image_bgr.shape[:2]
-    matrix = cv2.getRotationMatrix2D((width / 2.0, height / 2.0), -angle_deg, 1.0)
-    return cv2.warpAffine(
+    side = int(np.ceil(np.hypot(height, width)))
+    pad_y = (side - height) // 2
+    pad_x = (side - width) // 2
+    padded = cv2.copyMakeBorder(
         image_bgr,
+        pad_y,
+        side - height - pad_y,
+        pad_x,
+        side - width - pad_x,
+        cv2.BORDER_CONSTANT,
+        value=(0, 0, 0),
+    )
+    matrix = cv2.getRotationMatrix2D((side / 2.0, side / 2.0), -angle_deg, 1.0)
+    rotated = cv2.warpAffine(
+        padded,
         matrix,
-        (width, height),
+        (side, side),
         flags=cv2.INTER_LINEAR,
         borderValue=(0, 0, 0),
     )
+    y0 = (side - height) // 2
+    x0 = (side - width) // 2
+    return rotated[y0 : y0 + height, x0 : x0 + width]
 
 
 def deskew_crop(crop_bgr: np.ndarray, rotation_deg: float) -> np.ndarray:

@@ -17,4 +17,6 @@ Better Lens is the source of truth. d10 template files are numbered from 1: `(1)
 
 Crops and synthetic trays are a derived cache. Rebuild them from the raw folder with `python scripts/prepare_dataset.py --raw <local Better Lens path>`. Do not copy the cache between machines. The crop manifest also stores each die's outline rotation, scale, aspect ratio, and skew.
 
+Each `Samples/D100` group photo contains one minority d100: the bottom-left die, with thicker strokes and different neighboring numbers. Rolls use the majority die, so that bottom-left sample die is left out of the cutouts. d100 templates are kept.
+
 Rolls filenames do not include face values, so the evaluation harness scores rank counts. Face accuracy is measured on held-out Templates/Samples cutouts after training.
