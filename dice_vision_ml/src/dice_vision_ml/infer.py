@@ -1,0 +1,137 @@
+"""ONNX Runtime inference for a single tray frame."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import cv2
+import numpy as np
+import onnxruntime as ort
+
+from dice_vision_ml.config import load_config
+from dice_vision_ml.issues import flag_die_issues
+from dice_vision_ml.labels import ALL_FACE_VALUES, DIE_RANKS, FACE_VALUES
+from dice_vision_ml.schema import DieReading, RollReading
+from dice_vision_ml.segment import crop_die, find_die_blobs, tray_mask_from_backgrounds, tray_mask_from_frame
+
+
+def _softmax(logits: np.ndarray) -> np.ndarray:
+    shifted = logits - logits.max(axis=-1, keepdims=True)
+    exp = np.exp(shifted)
+    return exp / exp.sum(axis=-1, keepdims=True)
+
+
+def _preprocess(crop_bgr: np.ndarray, size: int = 128) -> np.ndarray:
+    rgb = cv2.cvtColor(crop_bgr, cv2.COLOR_BGR2RGB)
+    if rgb.shape[0] != size or rgb.shape[1] != size:
+        rgb = cv2.resize(rgb, (size, size), interpolation=cv2.INTER_AREA)
+    tensor = rgb.astype(np.float32) / 255.0
+    mean = np.array([0.485, 0.456, 0.406], dtype=np.float32)
+    std = np.array([0.229, 0.224, 0.225], dtype=np.float32)
+    tensor = (tensor - mean) / std
+    return np.transpose(tensor, (2, 0, 1))[None, ...]
+
+
+class DiceReader:
+    def __init__(
+        self,
+        rank_model: str | Path,
+        face_model: str | Path,
+        config_path: str | Path | None = None,
+        calibration_dir: str | Path | None = None,
+    ):
+        self.cfg = load_config(config_path)
+        providers = self.cfg["inference"].get("providers", ["CPUExecutionProvider"])
+        self.rank_session = ort.InferenceSession(str(rank_model), providers=providers)
+        self.face_session = ort.InferenceSession(str(face_model), providers=providers)
+        self.tray_mask = None
+        if calibration_dir:
+            backgrounds = []
+            for path in sorted(Path(calibration_dir).glob("*.jpg")):
+                image = cv2.imread(str(path), cv2.IMREAD_COLOR)
+                if image is not None:
+                    backgrounds.append(image)
+            if backgrounds:
+                self.tray_mask = tray_mask_from_backgrounds(
+                    backgrounds, dark_value_max=self.cfg["tray"]["dark_value_max"]
+                )
+
+    def read_image(self, image_bgr: np.ndarray) -> RollReading:
+        tray = self.tray_mask
+        if tray is None or tray.shape[:2] != image_bgr.shape[:2]:
+            tray = tray_mask_from_frame(image_bgr, dark_value_max=self.cfg["tray"]["dark_value_max"])
+        blobs = find_die_blobs(
+            image_bgr,
+            tray_mask=tray,
+            min_area=self.cfg["tray"]["min_die_area"],
+            max_area=self.cfg["tray"]["max_die_area"],
+            split_area_ratio=self.cfg["tray"]["split_area_ratio"],
+            min_fill=self.cfg["tray"].get("min_fill", 0.42),
+            max_aspect=self.cfg["tray"].get("max_aspect", 2.4),
+        )
+        median_area = float(np.median([blob.area for blob in blobs])) if blobs else 0.0
+        readings: list[DieReading] = []
+        for blob in blobs:
+            crop = crop_die(
+                image_bgr,
+                blob,
+                size=self.cfg["crops"]["size"],
+                margin=self.cfg["crops"]["margin"],
+            )
+            rank_name, rank_conf, face_value, face_conf = self._classify(crop)
+            issues = flag_die_issues(crop, blob, rank_conf, face_conf, median_area, self.cfg)
+            readings.append(
+                DieReading(
+                    die_rank=rank_name,
+                    face_value=face_value,
+                    confidence=float(min(rank_conf, face_conf)),
+                    rank_confidence=float(rank_conf),
+                    face_confidence=float(face_conf),
+                    bbox=[int(v) for v in blob.bbox],
+                    center=[float(blob.center[0]), float(blob.center[1])],
+                    polygon=[[float(x), float(y)] for x, y in blob.polygon.tolist()],
+                    issues=issues,
+                )
+            )
+        global_conf = float(min((die.confidence for die in readings), default=0.0))
+        roll_issues = sorted({issue for die in readings for issue in die.issues})
+        return RollReading(
+            image_width=int(image_bgr.shape[1]),
+            image_height=int(image_bgr.shape[0]),
+            dice=readings,
+            global_confidence=global_conf,
+            issues=roll_issues,
+            model={"rank": "onnx", "face": "onnx", "runtime": "onnxruntime"},
+        )
+
+    def read_path(self, image_path: str | Path) -> RollReading:
+        image = cv2.imread(str(image_path), cv2.IMREAD_COLOR)
+        if image is None:
+            raise FileNotFoundError(image_path)
+        return self.read_image(image)
+
+    def _classify(self, crop_bgr: np.ndarray) -> tuple[str, float, int | str, float]:
+        tensor = _preprocess(crop_bgr, size=self.cfg["crops"]["size"])
+        rank_logits = self.rank_session.run(None, {"image": tensor})[0][0]
+        rank_probs = _softmax(rank_logits)
+        rank_idx = int(rank_probs.argmax())
+        rank_conf = float(rank_probs[rank_idx])
+        rank_name = DIE_RANKS[rank_idx]
+        if rank_conf < self.cfg["inference"]["rank_confidence_unknown"]:
+            rank_name = "unknown"
+
+        face_logits = self.face_session.run(None, {"image": tensor})[0][0]
+        if rank_name in FACE_VALUES:
+            allowed = set(FACE_VALUES[rank_name])
+            mask = np.array([value in allowed for value in ALL_FACE_VALUES], dtype=bool)
+            masked = face_logits.copy()
+            masked[~mask] = -1e9
+        else:
+            masked = face_logits
+        face_probs = _softmax(masked)
+        face_idx = int(face_probs.argmax())
+        face_conf = float(face_probs[face_idx])
+        face_value: int | str = int(ALL_FACE_VALUES[face_idx])
+        if face_conf < self.cfg["inference"]["face_confidence_unknown"] or rank_name == "unknown":
+            face_value = "unknown"
+        return rank_name, rank_conf, face_value, face_conf
