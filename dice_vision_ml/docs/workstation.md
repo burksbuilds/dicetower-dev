@@ -8,15 +8,15 @@ These steps are meant for Andrew's local GPU box. Cloud agents should not need t
 4. Point at your local OneDrive copy. Crops do not need to be copied from anywhere:
 
 ```bash
-python scripts/prepare_dataset.py --raw "/path/to/04 Better Lens"
+python scripts/prepare_dataset.py --raw "C:\Users\aburks\OneDrive\Projects\Dice Tower\Test Tower\Images\04 Better Lens"
 ```
 
 Training scripts also rebuild that cache automatically if it is missing or stale.
 
 5. Optional: `python scripts/make_synthetic.py --raw "/path/to/04 Better Lens" --count 64`
-6. `python scripts/train_stage1_rank.py --raw "/path/to/04 Better Lens" --device cuda`
-7. `python scripts/train_stage2_face.py --raw "/path/to/04 Better Lens" --device cuda`
-8. `python scripts/export_onnx.py`
+6. `python scripts/train_stage1_rank.py --raw "C:\Users\aburks\OneDrive\Projects\Dice Tower\Test Tower\Images\04 Better Lens" --device cuda`
+7. `python scripts/train_stage2_face.py --raw "C:\Users\aburks\OneDrive\Projects\Dice Tower\Test Tower\Images\04 Better Lens" --device cuda`
+8. `pip install onnxscript` if export reports that module missing, then `python scripts/export_onnx.py`
 9. `python scripts/evaluate_rolls.py`
 10. Spot-check `Rolls/New/` frames that look glared or cocked:
 

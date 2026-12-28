@@ -9,6 +9,8 @@ from dice_vision_ml.labels import ALL_FACE_VALUES, DIE_RANKS
 
 
 class TinyDiceCNN(nn.Module):
+    """Rank classifier. Global pooling is enough for die color and silhouette."""
+
     def __init__(self, num_classes: int, width: int = 32):
         super().__init__()
         self.features = nn.Sequential(
@@ -36,17 +38,55 @@ class TinyDiceCNN(nn.Module):
         return self.classifier(feats)
 
 
+class SpatialFaceCNN(nn.Module):
+    """Face classifier that keeps a coarse spatial map so digits stay readable."""
+
+    def __init__(self, num_classes: int, width: int = 32):
+        super().__init__()
+        self.features = nn.Sequential(
+            nn.Conv2d(3, width, 3, padding=1),
+            nn.BatchNorm2d(width),
+            nn.ReLU(inplace=True),
+            nn.MaxPool2d(2),
+            nn.Conv2d(width, width * 2, 3, padding=1),
+            nn.BatchNorm2d(width * 2),
+            nn.ReLU(inplace=True),
+            nn.MaxPool2d(2),
+            nn.Conv2d(width * 2, width * 4, 3, padding=1),
+            nn.BatchNorm2d(width * 4),
+            nn.ReLU(inplace=True),
+            nn.MaxPool2d(2),
+            nn.Conv2d(width * 4, width * 4, 3, padding=1),
+            nn.BatchNorm2d(width * 4),
+            nn.ReLU(inplace=True),
+            nn.AdaptiveAvgPool2d((4, 4)),
+        )
+        self.classifier = nn.Sequential(
+            nn.Flatten(),
+            nn.Linear(width * 4 * 4 * 4, 128),
+            nn.ReLU(inplace=True),
+            nn.Dropout(0.2),
+            nn.Linear(128, num_classes),
+        )
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.classifier(self.features(x))
+
+
 def build_rank_model() -> TinyDiceCNN:
     return TinyDiceCNN(num_classes=len(DIE_RANKS), width=24)
 
 
-def build_face_model() -> TinyDiceCNN:
-    return TinyDiceCNN(num_classes=len(ALL_FACE_VALUES), width=32)
+def build_face_model(die_rank: str | None = None) -> SpatialFaceCNN:
+    if die_rank is None:
+        return SpatialFaceCNN(num_classes=len(ALL_FACE_VALUES), width=32)
+    from dice_vision_ml.labels import FACE_VALUES
+
+    return SpatialFaceCNN(num_classes=len(FACE_VALUES[die_rank]), width=32)
 
 
 def preprocess_bgr(crop_bgr, size: int = 128) -> torch.Tensor:
     import cv2
-    import numpy as np
 
     rgb = cv2.cvtColor(crop_bgr, cv2.COLOR_BGR2RGB)
     if rgb.shape[0] != size or rgb.shape[1] != size:

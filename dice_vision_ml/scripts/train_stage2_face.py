@@ -42,6 +42,7 @@ def main() -> None:
         glare_prob=cfg["train"]["synthetic_glare_prob"],
         seed=cfg["train"]["seed"],
         device=args.device,
+        rotation_jitter_deg=cfg["train"].get("face_rotation_jitter_deg", 15.0),
     )
     print(json.dumps(metrics, indent=2))
 

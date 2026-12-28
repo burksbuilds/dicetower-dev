@@ -10,7 +10,8 @@ import onnxruntime as ort
 
 from dice_vision_ml.config import load_config
 from dice_vision_ml.issues import flag_die_issues
-from dice_vision_ml.labels import ALL_FACE_VALUES, DIE_RANKS, FACE_VALUES
+from dice_vision_ml.labels import DIE_RANKS, FACE_VALUES
+from dice_vision_ml.pose import pose_from_blob, rotate_square
 from dice_vision_ml.schema import DieReading, RollReading
 from dice_vision_ml.segment import crop_die, find_die_blobs, tray_mask_from_backgrounds, tray_mask_from_frame
 
@@ -43,7 +44,17 @@ class DiceReader:
         self.cfg = load_config(config_path)
         providers = self.cfg["inference"].get("providers", ["CPUExecutionProvider"])
         self.rank_session = ort.InferenceSession(str(rank_model), providers=providers)
-        self.face_session = ort.InferenceSession(str(face_model), providers=providers)
+        face_path = Path(face_model)
+        face_dir = face_path if face_path.is_dir() else face_path.parent
+        self.face_sessions = {}
+        for rank in DIE_RANKS:
+            candidate = face_dir / f"face_{rank}.onnx"
+            if candidate.exists():
+                self.face_sessions[rank] = ort.InferenceSession(str(candidate), providers=providers)
+        if not self.face_sessions:
+            raise FileNotFoundError(
+                f"No per-rank face models found in {face_dir}. Expected face_d4.onnx ... face_d20.onnx."
+            )
         self.tray_mask = None
         if calibration_dir:
             backgrounds = []
@@ -78,7 +89,10 @@ class DiceReader:
                 size=self.cfg["crops"]["size"],
                 margin=self.cfg["crops"]["margin"],
             )
-            rank_name, rank_conf, face_value, face_conf = self._classify(crop)
+            pose = pose_from_blob(blob)
+            rank_name, rank_conf = self._classify_rank(crop)
+            face_value, face_conf = self._classify_face(crop, rank_name)
+            upright = self._upright_rotation(crop, rank_name)
             issues = flag_die_issues(crop, blob, rank_conf, face_conf, median_area, self.cfg)
             readings.append(
                 DieReading(
@@ -90,6 +104,11 @@ class DiceReader:
                     bbox=[int(v) for v in blob.bbox],
                     center=[float(blob.center[0]), float(blob.center[1])],
                     polygon=[[float(x), float(y)] for x, y in blob.polygon.tolist()],
+                    rotation_deg=pose.rotation_deg,
+                    upright_rotation_deg=upright,
+                    scale_px=pose.scale_px,
+                    aspect_ratio=pose.aspect_ratio,
+                    skew=pose.skew,
                     issues=issues,
                 )
             )
@@ -101,7 +120,7 @@ class DiceReader:
             dice=readings,
             global_confidence=global_conf,
             issues=roll_issues,
-            model={"rank": "onnx", "face": "onnx", "runtime": "onnxruntime"},
+            model={"rank": "onnx", "face": "onnx-per-rank", "runtime": "onnxruntime"},
         )
 
     def read_path(self, image_path: str | Path) -> RollReading:
@@ -110,7 +129,7 @@ class DiceReader:
             raise FileNotFoundError(image_path)
         return self.read_image(image)
 
-    def _classify(self, crop_bgr: np.ndarray) -> tuple[str, float, int | str, float]:
+    def _classify_rank(self, crop_bgr: np.ndarray) -> tuple[str, float]:
         tensor = _preprocess(crop_bgr, size=self.cfg["crops"]["size"])
         rank_logits = self.rank_session.run(None, {"image": tensor})[0][0]
         rank_probs = _softmax(rank_logits)
@@ -119,19 +138,36 @@ class DiceReader:
         rank_name = DIE_RANKS[rank_idx]
         if rank_conf < self.cfg["inference"]["rank_confidence_unknown"]:
             rank_name = "unknown"
+        return rank_name, rank_conf
 
-        face_logits = self.face_session.run(None, {"image": tensor})[0][0]
-        if rank_name in FACE_VALUES:
-            allowed = set(FACE_VALUES[rank_name])
-            mask = np.array([value in allowed for value in ALL_FACE_VALUES], dtype=bool)
-            masked = face_logits.copy()
-            masked[~mask] = -1e9
-        else:
-            masked = face_logits
-        face_probs = _softmax(masked)
+    def _classify_face(self, crop_bgr: np.ndarray, rank_name: str) -> tuple[int | str, float]:
+        if rank_name not in self.face_sessions:
+            return "unknown", 0.0
+        tensor = _preprocess(crop_bgr, size=self.cfg["crops"]["size"])
+        face_logits = self.face_sessions[rank_name].run(None, {"image": tensor})[0][0]
+        face_probs = _softmax(face_logits)
         face_idx = int(face_probs.argmax())
         face_conf = float(face_probs[face_idx])
-        face_value: int | str = int(ALL_FACE_VALUES[face_idx])
-        if face_conf < self.cfg["inference"]["face_confidence_unknown"] or rank_name == "unknown":
+        face_value: int | str = int(FACE_VALUES[rank_name][face_idx])
+        if face_conf < self.cfg["inference"]["face_confidence_unknown"]:
             face_value = "unknown"
-        return rank_name, rank_conf, face_value, face_conf
+        return face_value, face_conf
+
+    def _upright_rotation(self, crop_bgr: np.ndarray, rank_name: str) -> float:
+        """Clockwise rotation that makes the printed face read upright for review.
+
+        Silhouette angle alone is not enough: a barrel d4 can be axis-aligned
+        while the printed number is still sideways. The face model scores
+        candidate turns and the most confident reading wins.
+        """
+        if rank_name not in self.face_sessions:
+            return 0.0
+        best_conf = -1.0
+        chosen = 0.0
+        for angle in range(0, 360, 15):
+            rotated = rotate_square(crop_bgr, float(angle))
+            _face, face_conf = self._classify_face(rotated, rank_name)
+            if face_conf > best_conf:
+                best_conf = face_conf
+                chosen = float(angle)
+        return chosen

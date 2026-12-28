@@ -27,6 +27,11 @@ class DieReading:
     bbox: list[int]
     center: list[float]
     polygon: list[list[float]]
+    rotation_deg: float = 0.0
+    upright_rotation_deg: float = 0.0
+    scale_px: float = 0.0
+    aspect_ratio: float = 1.0
+    skew: float = 0.0
     issues: list[str] = field(default_factory=list)
 
     def to_dict(self) -> dict[str, Any]:
@@ -36,6 +41,11 @@ class DieReading:
         payload["face_confidence"] = round(float(self.face_confidence), 4)
         payload["center"] = [round(float(v), 2) for v in self.center]
         payload["polygon"] = [[round(float(x), 2), round(float(y), 2)] for x, y in self.polygon]
+        payload["rotation_deg"] = round(float(self.rotation_deg), 2)
+        payload["upright_rotation_deg"] = round(float(self.upright_rotation_deg), 2)
+        payload["scale_px"] = round(float(self.scale_px), 2)
+        payload["aspect_ratio"] = round(float(self.aspect_ratio), 3)
+        payload["skew"] = round(float(self.skew), 3)
         return payload
 
 

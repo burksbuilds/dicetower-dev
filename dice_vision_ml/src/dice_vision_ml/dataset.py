@@ -17,6 +17,7 @@ from dice_vision_ml.labels import (
     parse_sample_name,
     parse_template_name,
 )
+from dice_vision_ml.pose import pose_from_blob
 from dice_vision_ml.segment import crop_die, find_die_blobs, tray_mask_from_backgrounds
 
 
@@ -141,6 +142,7 @@ def extract_cutouts(raw_dir: Path, crops_dir: Path, crop_size: int = 128) -> dic
             anomalies.append(f"{path.name}: found {len(blobs)} dice, expected {expected}")
         for i, blob in enumerate(blobs):
             crop = crop_die(image, blob, size=crop_size)
+            pose = pose_from_blob(blob)
             crop_id = f"{split[:3].lower()}_{path.stem.replace(' ', '_')}_die{i}"
             rank_dir = crops_dir / "crop128" / rank
             rank_dir.mkdir(parents=True, exist_ok=True)
@@ -159,6 +161,10 @@ def extract_cutouts(raw_dir: Path, crops_dir: Path, crop_size: int = 128) -> dic
                     "bbox_w": blob.bbox[2],
                     "bbox_h": blob.bbox[3],
                     "area": int(blob.area),
+                    "rotation_deg": round(pose.rotation_deg, 3),
+                    "scale_px": round(pose.scale_px, 3),
+                    "aspect_ratio": round(pose.aspect_ratio, 4),
+                    "skew": round(pose.skew, 4),
                 }
             )
 
