@@ -51,10 +51,18 @@ def test_schema_round_trip():
         bbox=[10, 20, 30, 40],
         center=[25.0, 40.0],
         polygon=[[10.0, 20.0], [40.0, 20.0], [40.0, 60.0]],
+        rotation_deg=12.5,
+        upright_rotation_deg=77.5,
+        scale_px=42.0,
+        aspect_ratio=1.1,
+        skew=0.08,
         issues=["glare"],
     )
     roll = RollReading(2592, 1944, [die], 0.91, ["glare"], {"runtime": "onnxruntime"})
     payload = roll.to_dict()
     assert payload["dice"][0]["die_rank"] == "d20"
     assert payload["dice"][0]["face_value"] == 17
+    assert payload["dice"][0]["rotation_deg"] == 12.5
+    assert payload["dice"][0]["upright_rotation_deg"] == 77.5
+    assert payload["dice"][0]["scale_px"] == 42.0
     assert "unknown" != payload["dice"][0]["face_value"]

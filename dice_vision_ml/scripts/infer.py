@@ -18,7 +18,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("image", type=Path)
     parser.add_argument("--rank-model", type=Path, default=ROOT / "models" / "rank.onnx")
-    parser.add_argument("--face-model", type=Path, default=ROOT / "models" / "face.onnx")
+    parser.add_argument("--face-model", type=Path, default=ROOT / "models")
     parser.add_argument("--calibration", type=Path, default=ROOT / "data" / "raw" / "04 Better Lens" / "Calibration")
     parser.add_argument("--config", type=Path, default=ROOT / "configs" / "default.yaml")
     parser.add_argument("--out", type=Path, default=None)

@@ -3,4 +3,4 @@
 from dice_vision_ml.schema import DieReading, RollReading
 
 __all__ = ["DieReading", "RollReading"]
-__version__ = "0.1.0"
+__version__ = "0.2.0"

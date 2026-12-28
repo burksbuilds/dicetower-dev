@@ -9,7 +9,7 @@ from pathlib import Path
 from dice_vision_ml import __version__
 from dice_vision_ml.dataset import build_manifests, extract_cutouts
 
-CACHE_VERSION = 1
+CACHE_VERSION = 2
 
 
 def raw_fingerprint(raw_dir: Path) -> dict:

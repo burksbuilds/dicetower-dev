@@ -69,6 +69,7 @@ Each die reports:
 - `face_value`: integer, or `unknown`
 - `confidence`, `rank_confidence`, `face_confidence`
 - `bbox`, `center`, `polygon`
+- `rotation_deg`, `upright_rotation_deg`, `scale_px`, `aspect_ratio`, `skew`
 - `issues`: any of `stacked`, `cocked`, `occluded`, `glare`, `low_confidence`
 
 Reading conventions:
