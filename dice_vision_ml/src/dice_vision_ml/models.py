@@ -85,6 +85,25 @@ def build_face_model(die_rank: str | None = None) -> SpatialFaceCNN:
     return SpatialFaceCNN(num_classes=len(FACE_VALUES[die_rank]), width=32)
 
 
+# d8 top faces are small triangles surrounded by three large neighbors.
+# Zooming the center keeps the printed number and drops most of that shared layout.
+D8_FACE_ZOOM = 0.62
+
+
+def prepare_face_crop(crop_bgr, die_rank: str | None):
+    """Return the crop view the face model for ``die_rank`` was trained on."""
+    if die_rank != "d8":
+        return crop_bgr
+    import cv2
+
+    height, width = crop_bgr.shape[:2]
+    side = max(1, int(round(min(height, width) * D8_FACE_ZOOM)))
+    y0 = (height - side) // 2
+    x0 = (width - side) // 2
+    zoomed = crop_bgr[y0 : y0 + side, x0 : x0 + side]
+    return cv2.resize(zoomed, (width, height), interpolation=cv2.INTER_CUBIC)
+
+
 def preprocess_bgr(crop_bgr, size: int = 128) -> torch.Tensor:
     import cv2
 

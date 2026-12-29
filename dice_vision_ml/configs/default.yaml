@@ -32,8 +32,9 @@ train:
   seed: 7
   batch_size: 32
   epochs_rank: 12
-  epochs_face: 30
-  face_rotation_jitter_deg: 10
+  epochs_face: 80
+  face_rotation_jitter_deg: 180
+  face_rotation_copies: 4
   lr: 0.001
   val_fraction: 0.2
   synthetic_glare_prob: 0.5

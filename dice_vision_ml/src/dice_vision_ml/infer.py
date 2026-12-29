@@ -11,6 +11,7 @@ import onnxruntime as ort
 from dice_vision_ml.config import load_config
 from dice_vision_ml.issues import flag_die_issues
 from dice_vision_ml.labels import DIE_RANKS, FACE_VALUES
+from dice_vision_ml.models import prepare_face_crop
 from dice_vision_ml.pose import pose_from_blob, rotate_square
 from dice_vision_ml.schema import DieReading, RollReading
 from dice_vision_ml.segment import crop_die, find_die_blobs, tray_mask_from_backgrounds, tray_mask_from_frame
@@ -143,7 +144,8 @@ class DiceReader:
     def _classify_face(self, crop_bgr: np.ndarray, rank_name: str) -> tuple[int | str, float]:
         if rank_name not in self.face_sessions:
             return "unknown", 0.0
-        tensor = _preprocess(crop_bgr, size=self.cfg["crops"]["size"])
+        view = prepare_face_crop(crop_bgr, rank_name)
+        tensor = _preprocess(view, size=self.cfg["crops"]["size"])
         face_logits = self.face_sessions[rank_name].run(None, {"image": tensor})[0][0]
         face_probs = _softmax(face_logits)
         face_idx = int(face_probs.argmax())

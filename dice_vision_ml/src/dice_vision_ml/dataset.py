@@ -24,6 +24,20 @@ from dice_vision_ml.segment import crop_die, find_die_blobs, tray_mask_from_back
 IMAGE_SUFFIXES = {".jpg", ".jpeg"}
 
 
+def is_minority_d100_sample(rank: str, split: str, blobs: list, blob) -> bool:
+    """True for the odd d100 in a five-die sample photo.
+
+    Rolls use the majority d100. In each Samples/D100 group shot, the bottom-left
+    die has thicker strokes and different neighboring numbers, so it is left out
+    of the training cutouts. Templates stay untouched.
+    """
+    if rank != "d100" or split != "Samples" or len(blobs) != 5:
+        return False
+    bottom = sorted(blobs, key=lambda item: item.center[1], reverse=True)[:2]
+    minority = min(bottom, key=lambda item: item.center[0])
+    return blob is minority
+
+
 def iter_images(folder: Path) -> list[Path]:
     if not folder.exists():
         return []
@@ -134,13 +148,18 @@ def extract_cutouts(raw_dir: Path, crops_dir: Path, crop_size: int = 128) -> dic
     crops_dir.mkdir(parents=True, exist_ok=True)
     rows = []
     anomalies = []
+    excluded_minority_d100 = 0
 
     def handle(path: Path, rank: str, face: int, split: str, expected: int) -> None:
+        nonlocal excluded_minority_d100
         image = load_bgr(path)
         blobs = find_die_blobs(image, tray_mask=tray)
         if len(blobs) != expected:
             anomalies.append(f"{path.name}: found {len(blobs)} dice, expected {expected}")
         for i, blob in enumerate(blobs):
+            if is_minority_d100_sample(rank, split, blobs, blob):
+                excluded_minority_d100 += 1
+                continue
             crop = crop_die(image, blob, size=crop_size)
             pose = pose_from_blob(blob)
             crop_id = f"{split[:3].lower()}_{path.stem.replace(' ', '_')}_die{i}"
@@ -186,6 +205,7 @@ def extract_cutouts(raw_dir: Path, crops_dir: Path, crop_size: int = 128) -> dic
         per_face[row["die_rank"]][str(row["face_value"])] += 1
     summary = {
         "cutouts": len(rows),
+        "excluded_minority_d100": excluded_minority_d100,
         "anomalies": anomalies,
         "per_rank": dict(Counter(row["die_rank"] for row in rows)),
         "per_face": {rank: dict(counter) for rank, counter in per_face.items()},
