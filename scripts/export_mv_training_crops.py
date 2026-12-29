@@ -88,8 +88,10 @@ def save_crop(image, row: dict, radius: float, dest_root: Path) -> str:
     rank_dir = dest_root / "crop128" / row["mv_rank"]
     rank_dir.mkdir(parents=True, exist_ok=True)
     rel = Path("crop128") / row["mv_rank"] / f"{crop_id(row)}.png"
-    cv.imwrite(str(dest_root / rel), crop)
-    return str(rel)
+    dest = dest_root / rel
+    if not cv.imwrite(str(dest), crop):
+        raise RuntimeError(f"Failed to write crop: {dest}")
+    return str(rel).replace("\\", "/")
 
 
 def parse_args() -> argparse.Namespace:
@@ -103,6 +105,8 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
+    if not args.raw.exists():
+        raise SystemExit(f"Better Lens folder not found: {args.raw}")
     if not args.comparison.exists():
         raise SystemExit(f"Comparison file not found: {args.comparison}")
     rows = json.loads(args.comparison.read_text())["dice"]
@@ -187,6 +191,11 @@ def main() -> None:
         }
     (args.out / "summary.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2), flush=True)
+    if summary["gold"]["crops"] == 0:
+        raise SystemExit(
+            f"No gold crops were written from {args.raw}. "
+            "Check --raw and outputs/mv_training_crops/summary.json."
+        )
 
 
 if __name__ == "__main__":

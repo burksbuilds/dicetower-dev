@@ -66,7 +66,7 @@ python dice_vision_ml/scripts/export_onnx.py --models dice_vision_ml/models_revi
 python scripts/compare_old_new_face_models.py
 ```
 
-`build_reviewed_face_set.py` keeps gold Template/Sample labels and every reviewed crop whose `true_value` is a printed face. Crops marked `None` stay out. `export_onnx.py` skips the rank model when that folder only has face checkpoints. The comparison writes `outputs/old_new_face_compare/summary.json`.
+`build_reviewed_face_set.py` keeps gold Template/Sample labels and every reviewed crop whose `true_value` is a printed face. Crops marked `None` stay out. It looks up each reviewed crop by id, so a local export can place that file in `candidates` or `review`. `export_onnx.py` skips the rank model when that folder only has face checkpoints. The comparison writes `outputs/old_new_face_compare/summary.json`. Pass the same `--raw` Better Lens folder to the old-vision, compare, and export steps.
 
 ## Infer and evaluate
 

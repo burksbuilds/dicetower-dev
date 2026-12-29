@@ -173,6 +173,8 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
+    if not args.raw.exists():
+        raise SystemExit(f"Better Lens folder not found: {args.raw}")
     if not args.mv_results.exists():
         raise SystemExit(f"Old vision results not found: {args.mv_results}")
     payload = json.loads(args.mv_results.read_text())
