@@ -20,6 +20,11 @@ models/**
 models_reviewed/**
 !models_reviewed/*.onnx
 !models_reviewed/*.onnx.data
+models_face_angle/**
+!models_face_angle/*.onnx
+!models_face_angle/*.onnx.data
+!models_face_angle/*.json
+!models_face_angle/*.csv
 *.pt
 *.pth
 *.ncnn.bin

@@ -45,3 +45,18 @@ Pass the same `--raw` Better Lens folder to the first three commands. Keep every
 ```bash
 git add dice_vision_ml/models_reviewed/*.onnx dice_vision_ml/models_reviewed/*.onnx.data
 ```
+
+## Train face-and-angle models
+
+The reviewed crops must already exist. Angle labels are committed in `dice_vision_ml/labels/face_angles.csv`.
+
+```bash
+python scripts/run_face_angle_gpu_train.py --device cuda
+python scripts/validate_face_angle_models.py
+```
+
+Push the new exports and reports:
+
+```bash
+git add dice_vision_ml/models_face_angle/*.onnx dice_vision_ml/models_face_angle/*.onnx.data dice_vision_ml/models_face_angle/*.json dice_vision_ml/models_face_angle/*.csv
+```
