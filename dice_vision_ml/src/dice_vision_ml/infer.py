@@ -44,17 +44,32 @@ class DiceReader:
     ):
         self.cfg = load_config(config_path)
         providers = self.cfg["inference"].get("providers", ["CPUExecutionProvider"])
-        self.rank_session = ort.InferenceSession(str(rank_model), providers=providers)
+        rank_path = Path(rank_model)
+        rank_data = rank_path.with_name(rank_path.name + ".data")
+        if rank_path.exists() and rank_path.stat().st_size < 100_000 and not rank_data.exists():
+            raise FileNotFoundError(
+                f"Missing rank model weights: {rank_data}. "
+                "The rank.onnx export also needs rank.onnx.data."
+            )
+        self.rank_session = ort.InferenceSession(str(rank_path), providers=providers)
         face_path = Path(face_model)
         face_dir = face_path if face_path.is_dir() else face_path.parent
         self.face_sessions = {}
+        missing = []
         for rank in DIE_RANKS:
             candidate = face_dir / f"face_{rank}.onnx"
-            if candidate.exists():
-                self.face_sessions[rank] = ort.InferenceSession(str(candidate), providers=providers)
-        if not self.face_sessions:
+            data_file = candidate.with_name(candidate.name + ".data")
+            if not candidate.exists():
+                missing.append(candidate.name)
+                continue
+            if candidate.stat().st_size < 100_000 and not data_file.exists():
+                missing.append(data_file.name)
+                continue
+            self.face_sessions[rank] = ort.InferenceSession(str(candidate), providers=providers)
+        if missing:
             raise FileNotFoundError(
-                f"No per-rank face models found in {face_dir}. Expected face_d4.onnx ... face_d20.onnx."
+                f"Missing face model files in {face_dir}: {', '.join(missing)}. "
+                "Each face_*.onnx export also needs its face_*.onnx.data weights file."
             )
         self.tray_mask = None
         if calibration_dir:

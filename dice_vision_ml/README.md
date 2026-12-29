@@ -14,7 +14,7 @@ The reader takes one 2592×1944 top-down tray frame and returns structured per-d
 - Inference CLI that prints the JSON schema
 - Evaluation harness for `Rolls/`, `Rolls/OLD/`, and `Rolls/New/`
 
-Images, crops, synthetic frames, and model weights stay out of git.
+Images, crops, and synthetic frames stay out of git. ONNX exports and their `.onnx.data` weight files can be committed. PyTorch `.pt` checkpoints stay local.
 
 ## Setup
 
@@ -53,6 +53,20 @@ python scripts/export_onnx.py
 ```
 
 CPU also works for a smoke run; drop `--device cuda`. Face training starts with a small rotation and widens to a full turn, so a real roll can land at any angle. The printed `best_val_acc_rotated` is the held-out score after those rotations. Rebuild the crop cache before retraining: each d100 sample group now leaves out the minority bottom-left die.
+
+To retrain faces on the reviewed roll crops, run these from the repo root. Keep the current ONNX files in `dice_vision_ml/models` as the old baseline. Write the new checkpoints to `dice_vision_ml/models_reviewed`.
+
+```bash
+python scripts/run_old_vision_batch.py --raw "/path/to/04 Better Lens"
+python scripts/compare_mv_ml_faces.py --raw "/path/to/04 Better Lens"
+python scripts/export_mv_training_crops.py --raw "/path/to/04 Better Lens"
+python scripts/build_reviewed_face_set.py
+python dice_vision_ml/scripts/train_stage2_face.py --crops outputs/reviewed_face_crops --skip-prepare --out dice_vision_ml/models_reviewed --device cuda
+python dice_vision_ml/scripts/export_onnx.py --models dice_vision_ml/models_reviewed
+python scripts/compare_old_new_face_models.py
+```
+
+`build_reviewed_face_set.py` keeps gold Template/Sample labels and every reviewed crop whose `true_value` is a printed face. Crops marked `None` stay out. It looks up each reviewed crop by id, so a local export can place that file in `candidates` or `review`. `export_onnx.py` skips the rank model when that folder only has face checkpoints. The comparison writes `outputs/old_new_face_compare/summary.json`. Pass the same `--raw` Better Lens folder to the old-vision, compare, and export steps.
 
 ## Infer and evaluate
 

@@ -47,6 +47,10 @@ DEFAULT_RAW = ROOT / "dice_vision_ml" / "data" / "raw" / "04 Better Lens"
 DEFAULT_OUT = ROOT / "outputs" / "old_vision"
 
 
+def posix_rel(path: str | Path) -> str:
+    return str(path).replace("\\", "/")
+
+
 def die_key(rank: str | int) -> str:
     return str(rank).lower().lstrip("d")
 
@@ -226,7 +230,7 @@ def run_job(dieset: DieSet, roi_mask: np.ndarray, job: dict, raw_dir: Path) -> d
     dice = [serialize_die(result) for result in results]
     scored = score_image(job, dice)
     return {
-        "path": str(job["path"].relative_to(raw_dir)),
+        "path": job["path"].relative_to(raw_dir).as_posix(),
         "split": job["split"],
         "tags": job["tags"],
         "expected_rank": job["expected_rank"],
@@ -335,7 +339,7 @@ def main() -> None:
             row = run_job(dieset, roi_mask, job, raw_dir)
         except Exception as exc:  # keep the batch going and record the failure
             row = {
-                "path": str(rel),
+                "path": rel.as_posix(),
                 "split": job["split"],
                 "tags": job["tags"],
                 "expected_rank": job["expected_rank"],
