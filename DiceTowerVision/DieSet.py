@@ -75,6 +75,15 @@ class DieSet:
         return dies
     
     def get_die_faces_from_image(self, image_RGB, rolls=None, roi_mask=None, rank_confidence=0.75, face_confidence=0.75, log_level=LOG_LEVEL_FATAL):
+        """Find dice in a tray frame.
+
+        ``rolls`` is an optional rank hint keyed by die name (``'6'``, ``'20'``, ...).
+        ``None`` searches every loaded rank. A positive count stops that rank after
+        that many finds. A negative count keeps that rank eligible until no
+        confident die remains, which is how to say "only d6 in this frame, count
+        unknown". The search also ends when the best remaining candidate is below
+        ``rank_confidence``.
+        """
         if log_level >= LOG_LEVEL_VERBOSE:
             plt.imshow(image_RGB)
             plt.show()
@@ -118,6 +127,8 @@ class DieSet:
                 break
 
             rolls_remaining[best_die_match.die.name] -= 1
+            # Positive counts stop at zero. Negative counts stay eligible: they mean
+            # unlimited dice of that rank, and the loop ends on low confidence.
             if rolls_remaining[best_die_match.die.name] == 0:
                 dies_to_match = [die for die in dies_to_match if die.name != best_die_match.die.name]
             die_mask_radius = int(best_die_match.die.imaging_settings.average_circumscribed_radius*(1-(1-best_die_match.die.geometry.enscribed_perimeter_ratio)/2))
