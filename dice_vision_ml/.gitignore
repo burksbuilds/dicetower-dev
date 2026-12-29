@@ -15,10 +15,13 @@ data/manifests/
 # Model weights and exports
 models/**
 !models/.gitkeep
+!models/*.onnx
+!models/*.onnx.data
 models_reviewed/**
+!models_reviewed/*.onnx
+!models_reviewed/*.onnx.data
 *.pt
 *.pth
-*.onnx
 *.ncnn.bin
 *.ncnn.param
 

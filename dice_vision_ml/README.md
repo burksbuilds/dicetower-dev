@@ -14,7 +14,7 @@ The reader takes one 2592×1944 top-down tray frame and returns structured per-d
 - Inference CLI that prints the JSON schema
 - Evaluation harness for `Rolls/`, `Rolls/OLD/`, and `Rolls/New/`
 
-Images, crops, synthetic frames, and model weights stay out of git.
+Images, crops, and synthetic frames stay out of git. ONNX exports and their `.onnx.data` weight files can be committed. PyTorch `.pt` checkpoints stay local.
 
 ## Setup
 
