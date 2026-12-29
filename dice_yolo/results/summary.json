@@ -1,0 +1,15 @@
+{
+  "any_die": {
+    "task": "any_die",
+    "images": 92,
+    "count_match": 0.9348,
+    "conf": 0.25
+  },
+  "rank": {
+    "task": "rank",
+    "images": 92,
+    "count_match": 0.913,
+    "conf": 0.25,
+    "rank_count_match": 0.913
+  }
+}
