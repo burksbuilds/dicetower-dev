@@ -1,0 +1,656 @@
+{
+  "task": "face_angle",
+  "die_rank": "d20",
+  "warm_start": true,
+  "train_crops": 320,
+  "val_crops": 78,
+  "trusted_train_angles": 310,
+  "val_face_acc": 1.0,
+  "val_face_acc_rotated": 0.9871794871794872,
+  "val_angle_median_deg": 6.542499867980083,
+  "val_angle_within_15_deg": 0.8265765765765766,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.45508534982800486,
+      "val_face_acc": 0.9615384615384616,
+      "val_face_acc_rotated": 0.9551282051282052,
+      "val_angle_median_deg": 55.90746032466866,
+      "val_angle_within_15_deg": 0.1373873873873874
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.20584095306694508,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9636752136752137,
+      "val_angle_median_deg": 43.3314840955004,
+      "val_angle_within_15_deg": 0.3153153153153153
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.14336701724678277,
+      "val_face_acc": 0.8717948717948718,
+      "val_face_acc_rotated": 0.8376068376068376,
+      "val_angle_median_deg": 39.034871389287375,
+      "val_angle_within_15_deg": 0.22297297297297297
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.11493004374206066,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9572649572649573,
+      "val_angle_median_deg": 37.58784179636902,
+      "val_angle_within_15_deg": 0.1981981981981982
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1089740451425314,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9465811965811965,
+      "val_angle_median_deg": 20.101955096601102,
+      "val_angle_within_15_deg": 0.39864864864864863
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.09820820093154907,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.9209401709401709,
+      "val_angle_median_deg": 21.802866635091476,
+      "val_angle_within_15_deg": 0.38738738738738737
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.11780431931838393,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.938034188034188,
+      "val_angle_median_deg": 20.538448837163628,
+      "val_angle_within_15_deg": 0.42792792792792794
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.10866871494799853,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.8952991452991453,
+      "val_angle_median_deg": 20.40037752753686,
+      "val_angle_within_15_deg": 0.40540540540540543
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.11051167128607631,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9508547008547008,
+      "val_angle_median_deg": 20.558793773731622,
+      "val_angle_within_15_deg": 0.3918918918918919
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.08994177784770727,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9273504273504274,
+      "val_angle_median_deg": 14.278020671378869,
+      "val_angle_within_15_deg": 0.5180180180180181
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.06286476608365774,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9636752136752137,
+      "val_angle_median_deg": 14.790155054972928,
+      "val_angle_within_15_deg": 0.5067567567567568
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.06953924717381596,
+      "val_face_acc": 0.9615384615384616,
+      "val_face_acc_rotated": 0.9508547008547008,
+      "val_angle_median_deg": 17.888200207645397,
+      "val_angle_within_15_deg": 0.4369369369369369
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.0671535160858184,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.9401709401709402,
+      "val_angle_median_deg": 12.57040492063837,
+      "val_angle_within_15_deg": 0.5585585585585585
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.06021014885045588,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9700854700854701,
+      "val_angle_median_deg": 12.2471564165659,
+      "val_angle_within_15_deg": 0.5878378378378378
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.061415837006643416,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.8824786324786325,
+      "val_angle_median_deg": 12.882583271873129,
+      "val_angle_within_15_deg": 0.5855855855855856
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.09765201341360807,
+      "val_face_acc": 0.8076923076923077,
+      "val_face_acc_rotated": 0.7777777777777778,
+      "val_angle_median_deg": 12.510715160743814,
+      "val_angle_within_15_deg": 0.5720720720720721
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.12345192404463887,
+      "val_face_acc": 0.8589743589743589,
+      "val_face_acc_rotated": 0.8632478632478633,
+      "val_angle_median_deg": 15.477410145439116,
+      "val_angle_within_15_deg": 0.4954954954954955
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.09018550938926637,
+      "val_face_acc": 0.9358974358974359,
+      "val_face_acc_rotated": 0.844017094017094,
+      "val_angle_median_deg": 25.080688378781076,
+      "val_angle_within_15_deg": 0.30180180180180183
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.07028030315414072,
+      "val_face_acc": 0.9102564102564102,
+      "val_face_acc_rotated": 0.8782051282051282,
+      "val_angle_median_deg": 14.207204961757455,
+      "val_angle_within_15_deg": 0.5225225225225225
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.08129700124263764,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.9145299145299145,
+      "val_angle_median_deg": 10.213724439929074,
+      "val_angle_within_15_deg": 0.6621621621621622
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.07051261132583023,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.938034188034188,
+      "val_angle_median_deg": 9.631586132479498,
+      "val_angle_within_15_deg": 0.6891891891891891
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.18790097772143782,
+      "val_face_acc": 0.8076923076923077,
+      "val_face_acc_rotated": 0.7585470085470085,
+      "val_angle_median_deg": 47.00921683564525,
+      "val_angle_within_15_deg": 0.16891891891891891
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.200463779643178,
+      "val_face_acc": 0.9615384615384616,
+      "val_face_acc_rotated": 0.9551282051282052,
+      "val_angle_median_deg": 16.57193745674806,
+      "val_angle_within_15_deg": 0.4391891891891892
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.08095955918543041,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9123931623931624,
+      "val_angle_median_deg": 11.352074096578164,
+      "val_angle_within_15_deg": 0.6171171171171171
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.0804211222101003,
+      "val_face_acc": 1.0,
+      "val_face_acc_rotated": 0.9572649572649573,
+      "val_angle_median_deg": 13.782951909083039,
+      "val_angle_within_15_deg": 0.5157657657657657
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.09144589249044657,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9658119658119658,
+      "val_angle_median_deg": 15.854993061352928,
+      "val_angle_within_15_deg": 0.46846846846846846
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.0773334488272667,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9572649572649573,
+      "val_angle_median_deg": 9.957766358887227,
+      "val_angle_within_15_deg": 0.668918918918919
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.06935218325816095,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9529914529914529,
+      "val_angle_median_deg": 15.577198588269482,
+      "val_angle_within_15_deg": 0.49099099099099097
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.058588733430951834,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9465811965811965,
+      "val_angle_median_deg": 15.960547264035654,
+      "val_angle_within_15_deg": 0.47072072072072074
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.047909974865615365,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9850427350427351,
+      "val_angle_median_deg": 10.110462147668073,
+      "val_angle_within_15_deg": 0.6936936936936937
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.07308756317943335,
+      "val_face_acc": 0.9230769230769231,
+      "val_face_acc_rotated": 0.9017094017094017,
+      "val_angle_median_deg": 10.48443952963816,
+      "val_angle_within_15_deg": 0.6801801801801802
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.07697044829837978,
+      "val_face_acc": 0.9358974358974359,
+      "val_face_acc_rotated": 0.9102564102564102,
+      "val_angle_median_deg": 12.14600796212747,
+      "val_angle_within_15_deg": 0.5900900900900901
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.05811403100378811,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9658119658119658,
+      "val_angle_median_deg": 9.534870898099193,
+      "val_angle_within_15_deg": 0.668918918918919
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.07180600678548217,
+      "val_face_acc": 0.9615384615384616,
+      "val_face_acc_rotated": 0.9700854700854701,
+      "val_angle_median_deg": 9.554211024455391,
+      "val_angle_within_15_deg": 0.6554054054054054
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.08976620654575526,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9529914529914529,
+      "val_angle_median_deg": 9.288717846043916,
+      "val_angle_within_15_deg": 0.7207207207207207
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.0655989000108093,
+      "val_face_acc": 0.9358974358974359,
+      "val_face_acc_rotated": 0.8931623931623932,
+      "val_angle_median_deg": 9.41454239801422,
+      "val_angle_within_15_deg": 0.6914414414414415
+    },
+    {
+      "epoch": 37,
+      "train_loss": 0.053365137847140434,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9551282051282052,
+      "val_angle_median_deg": 7.830790856886409,
+      "val_angle_within_15_deg": 0.7882882882882883
+    },
+    {
+      "epoch": 38,
+      "train_loss": 0.05555797887500376,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9743589743589743,
+      "val_angle_median_deg": 7.177802622472512,
+      "val_angle_within_15_deg": 0.7995495495495496
+    },
+    {
+      "epoch": 39,
+      "train_loss": 0.04428447035606951,
+      "val_face_acc": 0.9615384615384616,
+      "val_face_acc_rotated": 0.9594017094017094,
+      "val_angle_median_deg": 9.39282310787425,
+      "val_angle_within_15_deg": 0.7004504504504504
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.05996524502988905,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9508547008547008,
+      "val_angle_median_deg": 9.29706178846422,
+      "val_angle_within_15_deg": 0.6959459459459459
+    },
+    {
+      "epoch": 41,
+      "train_loss": 0.06834307326935232,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.9444444444444444,
+      "val_angle_median_deg": 8.323911594132454,
+      "val_angle_within_15_deg": 0.7117117117117117
+    },
+    {
+      "epoch": 42,
+      "train_loss": 0.07317275837995112,
+      "val_face_acc": 0.9230769230769231,
+      "val_face_acc_rotated": 0.9145299145299145,
+      "val_angle_median_deg": 9.376142465414297,
+      "val_angle_within_15_deg": 0.7027027027027027
+    },
+    {
+      "epoch": 43,
+      "train_loss": 0.04941976044792682,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.9594017094017094,
+      "val_angle_median_deg": 6.7787893150469785,
+      "val_angle_within_15_deg": 0.8063063063063063
+    },
+    {
+      "epoch": 44,
+      "train_loss": 0.0507235947297886,
+      "val_face_acc": 0.8717948717948718,
+      "val_face_acc_rotated": 0.8760683760683761,
+      "val_angle_median_deg": 8.007128096389437,
+      "val_angle_within_15_deg": 0.7927927927927928
+    },
+    {
+      "epoch": 45,
+      "train_loss": 0.04581933696754277,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9786324786324786,
+      "val_angle_median_deg": 7.673581305181557,
+      "val_angle_within_15_deg": 0.7882882882882883
+    },
+    {
+      "epoch": 46,
+      "train_loss": 0.05967405221890658,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9743589743589743,
+      "val_angle_median_deg": 6.7385765124539745,
+      "val_angle_within_15_deg": 0.8333333333333334
+    },
+    {
+      "epoch": 47,
+      "train_loss": 0.04773661710787565,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9551282051282052,
+      "val_angle_median_deg": 6.4937364364336645,
+      "val_angle_within_15_deg": 0.8513513513513513
+    },
+    {
+      "epoch": 48,
+      "train_loss": 0.034519879845902324,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9786324786324786,
+      "val_angle_median_deg": 5.665256351127944,
+      "val_angle_within_15_deg": 0.8558558558558559
+    },
+    {
+      "epoch": 49,
+      "train_loss": 0.0333594040828757,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.938034188034188,
+      "val_angle_median_deg": 6.76301380470133,
+      "val_angle_within_15_deg": 0.8355855855855856
+    },
+    {
+      "epoch": 50,
+      "train_loss": 0.07561466312035918,
+      "val_face_acc": 0.3974358974358974,
+      "val_face_acc_rotated": 0.4337606837606838,
+      "val_angle_median_deg": 11.074008512892988,
+      "val_angle_within_15_deg": 0.6779279279279279
+    },
+    {
+      "epoch": 51,
+      "train_loss": 0.05473694885149598,
+      "val_face_acc": 0.9358974358974359,
+      "val_face_acc_rotated": 0.938034188034188,
+      "val_angle_median_deg": 6.523689712793271,
+      "val_angle_within_15_deg": 0.8445945945945946
+    },
+    {
+      "epoch": 52,
+      "train_loss": 0.05663725060876459,
+      "val_face_acc": 0.9102564102564102,
+      "val_face_acc_rotated": 0.9294871794871795,
+      "val_angle_median_deg": 7.298374185384262,
+      "val_angle_within_15_deg": 0.7567567567567568
+    },
+    {
+      "epoch": 53,
+      "train_loss": 0.060073165223002434,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9722222222222222,
+      "val_angle_median_deg": 5.891709419521286,
+      "val_angle_within_15_deg": 0.8603603603603603
+    },
+    {
+      "epoch": 54,
+      "train_loss": 0.04003927626181394,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9508547008547008,
+      "val_angle_median_deg": 5.510792358083876,
+      "val_angle_within_15_deg": 0.8423423423423423
+    },
+    {
+      "epoch": 55,
+      "train_loss": 0.026824735291302203,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9807692307692307,
+      "val_angle_median_deg": 5.51416047409532,
+      "val_angle_within_15_deg": 0.8490990990990991
+    },
+    {
+      "epoch": 56,
+      "train_loss": 0.03628146533155814,
+      "val_face_acc": 0.8076923076923077,
+      "val_face_acc_rotated": 0.8076923076923077,
+      "val_angle_median_deg": 6.568389188602936,
+      "val_angle_within_15_deg": 0.8333333333333334
+    },
+    {
+      "epoch": 57,
+      "train_loss": 0.06959491905290634,
+      "val_face_acc": 0.6794871794871795,
+      "val_face_acc_rotated": 0.6901709401709402,
+      "val_angle_median_deg": 10.753991225271747,
+      "val_angle_within_15_deg": 0.6846846846846847
+    },
+    {
+      "epoch": 58,
+      "train_loss": 0.058732670499011874,
+      "val_face_acc": 0.9487179487179487,
+      "val_face_acc_rotated": 0.9529914529914529,
+      "val_angle_median_deg": 8.339633901395167,
+      "val_angle_within_15_deg": 0.7792792792792793
+    },
+    {
+      "epoch": 59,
+      "train_loss": 0.04688827833160758,
+      "val_face_acc": 0.9615384615384616,
+      "val_face_acc_rotated": 0.967948717948718,
+      "val_angle_median_deg": 8.51583282313328,
+      "val_angle_within_15_deg": 0.7162162162162162
+    },
+    {
+      "epoch": 60,
+      "train_loss": 0.03721308934036642,
+      "val_face_acc": 0.9230769230769231,
+      "val_face_acc_rotated": 0.9273504273504274,
+      "val_angle_median_deg": 6.445423013878852,
+      "val_angle_within_15_deg": 0.8693693693693694
+    },
+    {
+      "epoch": 61,
+      "train_loss": 0.027387733350042253,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9700854700854701,
+      "val_angle_median_deg": 5.167858222722657,
+      "val_angle_within_15_deg": 0.8941441441441441
+    },
+    {
+      "epoch": 62,
+      "train_loss": 0.02983538106782362,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9807692307692307,
+      "val_angle_median_deg": 4.649449088079422,
+      "val_angle_within_15_deg": 0.9076576576576577
+    },
+    {
+      "epoch": 63,
+      "train_loss": 0.031797862972598526,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9807692307692307,
+      "val_angle_median_deg": 6.390284071370505,
+      "val_angle_within_15_deg": 0.8626126126126126
+    },
+    {
+      "epoch": 64,
+      "train_loss": 0.019868942559696734,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9700854700854701,
+      "val_angle_median_deg": 5.994110562399584,
+      "val_angle_within_15_deg": 0.8716216216216216
+    },
+    {
+      "epoch": 65,
+      "train_loss": 0.032786501536611466,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9743589743589743,
+      "val_angle_median_deg": 4.7437667017329375,
+      "val_angle_within_15_deg": 0.8896396396396397
+    },
+    {
+      "epoch": 66,
+      "train_loss": 0.02804985375260003,
+      "val_face_acc": 0.9358974358974359,
+      "val_face_acc_rotated": 0.9316239316239316,
+      "val_angle_median_deg": 5.6670682926371825,
+      "val_angle_within_15_deg": 0.8873873873873874
+    },
+    {
+      "epoch": 67,
+      "train_loss": 0.037548798538045956,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9594017094017094,
+      "val_angle_median_deg": 6.23632590951928,
+      "val_angle_within_15_deg": 0.8536036036036037
+    },
+    {
+      "epoch": 68,
+      "train_loss": 0.02648324449546635,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9743589743589743,
+      "val_angle_median_deg": 4.482217988366621,
+      "val_angle_within_15_deg": 0.918918918918919
+    },
+    {
+      "epoch": 69,
+      "train_loss": 0.04558875360526145,
+      "val_face_acc": 0.8333333333333334,
+      "val_face_acc_rotated": 0.8589743589743589,
+      "val_angle_median_deg": 6.876259492291922,
+      "val_angle_within_15_deg": 0.8018018018018018
+    },
+    {
+      "epoch": 70,
+      "train_loss": 0.04287912944564596,
+      "val_face_acc": 0.9615384615384616,
+      "val_face_acc_rotated": 0.9551282051282052,
+      "val_angle_median_deg": 5.916413771514669,
+      "val_angle_within_15_deg": 0.8716216216216216
+    },
+    {
+      "epoch": 71,
+      "train_loss": 0.05873915506526828,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9252136752136753,
+      "val_angle_median_deg": 6.925741377919763,
+      "val_angle_within_15_deg": 0.7612612612612613
+    },
+    {
+      "epoch": 72,
+      "train_loss": 0.05926435799337924,
+      "val_face_acc": 0.9230769230769231,
+      "val_face_acc_rotated": 0.9166666666666666,
+      "val_angle_median_deg": 6.751543152466951,
+      "val_angle_within_15_deg": 0.8063063063063063
+    },
+    {
+      "epoch": 73,
+      "train_loss": 0.0766508319415152,
+      "val_face_acc": 0.9615384615384616,
+      "val_face_acc_rotated": 0.9188034188034188,
+      "val_angle_median_deg": 6.398428626148444,
+      "val_angle_within_15_deg": 0.8558558558558559
+    },
+    {
+      "epoch": 74,
+      "train_loss": 0.04616225640056655,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9807692307692307,
+      "val_angle_median_deg": 4.281968250928202,
+      "val_angle_within_15_deg": 0.9099099099099099
+    },
+    {
+      "epoch": 75,
+      "train_loss": 0.036851026280783114,
+      "val_face_acc": 1.0,
+      "val_face_acc_rotated": 0.9786324786324786,
+      "val_angle_median_deg": 4.644830319160388,
+      "val_angle_within_15_deg": 0.918918918918919
+    },
+    {
+      "epoch": 76,
+      "train_loss": 0.021956811170093717,
+      "val_face_acc": 1.0,
+      "val_face_acc_rotated": 0.9871794871794872,
+      "val_angle_median_deg": 6.542499867980083,
+      "val_angle_within_15_deg": 0.8265765765765766
+    },
+    {
+      "epoch": 77,
+      "train_loss": 0.026753669627942143,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9807692307692307,
+      "val_angle_median_deg": 4.580382009478413,
+      "val_angle_within_15_deg": 0.9279279279279279
+    },
+    {
+      "epoch": 78,
+      "train_loss": 0.04068390697939321,
+      "val_face_acc": 0.8589743589743589,
+      "val_face_acc_rotated": 0.8717948717948718,
+      "val_angle_median_deg": 5.290787254208141,
+      "val_angle_within_15_deg": 0.8738738738738738
+    },
+    {
+      "epoch": 79,
+      "train_loss": 0.038105240161530676,
+      "val_face_acc": 0.9871794871794872,
+      "val_face_acc_rotated": 0.9700854700854701,
+      "val_angle_median_deg": 5.634528358799827,
+      "val_angle_within_15_deg": 0.8941441441441441
+    },
+    {
+      "epoch": 80,
+      "train_loss": 0.036031749320682135,
+      "val_face_acc": 0.9743589743589743,
+      "val_face_acc_rotated": 0.9764957264957265,
+      "val_angle_median_deg": 6.338730171858352,
+      "val_angle_within_15_deg": 0.8581081081081081
+    }
+  ],
+  "checkpoint": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle\\face_d20_best.pt",
+  "device": "cuda"
+}

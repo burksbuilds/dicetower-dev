@@ -1,0 +1,34 @@
+{
+  "task": "face_angle",
+  "device": "cuda",
+  "crops": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\outputs\\reviewed_face_crops",
+  "angles": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\labels\\face_angles.csv",
+  "epochs": 80,
+  "best_val_face_acc_rotated": {
+    "d4": 0.9857142857142858,
+    "d6": 1.0,
+    "d8": 1.0,
+    "d10": 1.0,
+    "d100": 0.9537037037037037,
+    "d12": 0.9962121212121212,
+    "d20": 0.9871794871794872
+  },
+  "best_val_angle_median_deg": {
+    "d4": 1.9053545837962957,
+    "d6": 2.699923652643662,
+    "d8": 4.091406057890765,
+    "d10": 3.4013217201210466,
+    "d100": 2.098123204026507,
+    "d12": 23.967421409486406,
+    "d20": 6.542499867980083
+  },
+  "onnx": {
+    "d4": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle\\face_d4.onnx",
+    "d6": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle\\face_d6.onnx",
+    "d8": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle\\face_d8.onnx",
+    "d10": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle\\face_d10.onnx",
+    "d100": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle\\face_d100.onnx",
+    "d12": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle\\face_d12.onnx",
+    "d20": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle\\face_d20.onnx"
+  }
+}

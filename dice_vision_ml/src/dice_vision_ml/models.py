@@ -85,6 +85,86 @@ def build_face_model(die_rank: str | None = None) -> SpatialFaceCNN:
     return SpatialFaceCNN(num_classes=len(FACE_VALUES[die_rank]), width=32)
 
 
+class SpatialFaceAngleCNN(nn.Module):
+    """Face classifier that also predicts the clockwise upright rotation.
+
+    The angle head returns a unit ``(sin, cos)`` pair. Decode it with
+    ``atan2(sin, cos)``. The shared spatial map is the same one the face-only
+    model uses, so a face-only checkpoint can warm-start the body and face head.
+    """
+
+    def __init__(self, num_classes: int, width: int = 32):
+        super().__init__()
+        self.features = nn.Sequential(
+            nn.Conv2d(3, width, 3, padding=1),
+            nn.BatchNorm2d(width),
+            nn.ReLU(inplace=True),
+            nn.MaxPool2d(2),
+            nn.Conv2d(width, width * 2, 3, padding=1),
+            nn.BatchNorm2d(width * 2),
+            nn.ReLU(inplace=True),
+            nn.MaxPool2d(2),
+            nn.Conv2d(width * 2, width * 4, 3, padding=1),
+            nn.BatchNorm2d(width * 4),
+            nn.ReLU(inplace=True),
+            nn.MaxPool2d(2),
+            nn.Conv2d(width * 4, width * 4, 3, padding=1),
+            nn.BatchNorm2d(width * 4),
+            nn.ReLU(inplace=True),
+            nn.AdaptiveAvgPool2d((4, 4)),
+        )
+        flat = width * 4 * 4 * 4
+        self.face_head = nn.Sequential(
+            nn.Flatten(),
+            nn.Linear(flat, 128),
+            nn.ReLU(inplace=True),
+            nn.Dropout(0.2),
+            nn.Linear(128, num_classes),
+        )
+        self.angle_head = nn.Sequential(
+            nn.Flatten(),
+            nn.Linear(flat, 64),
+            nn.ReLU(inplace=True),
+            nn.Linear(64, 2),
+        )
+
+    def forward(self, x: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
+        feats = self.features(x)
+        logits = self.face_head(feats)
+        angle = self.angle_head(feats)
+        angle = angle / angle.norm(dim=1, keepdim=True).clamp_min(1e-6)
+        return logits, angle
+
+    def load_face_checkpoint(self, state_dict: dict) -> None:
+        """Copy a ``SpatialFaceCNN`` checkpoint into the shared body and face head."""
+        mapped = {}
+        for key, value in state_dict.items():
+            if key.startswith("classifier."):
+                mapped["face_head." + key[len("classifier.") :]] = value
+            else:
+                mapped[key] = value
+        missing, unexpected = self.load_state_dict(mapped, strict=False)
+        unexpected = [key for key in unexpected if not key.startswith("angle_head.")]
+        missing = [key for key in missing if not key.startswith("angle_head.")]
+        if missing or unexpected:
+            raise RuntimeError(f"Face checkpoint did not match: missing={missing} unexpected={unexpected}")
+
+
+def build_face_angle_model(die_rank: str) -> SpatialFaceAngleCNN:
+    from dice_vision_ml.labels import FACE_VALUES
+
+    return SpatialFaceAngleCNN(num_classes=len(FACE_VALUES[die_rank]), width=32)
+
+
+def decode_upright_rotation(angle_vec) -> float:
+    """Return clockwise upright rotation in degrees, in ``[0, 360)``."""
+    import math
+
+    sin_a = float(angle_vec[0])
+    cos_a = float(angle_vec[1])
+    return math.degrees(math.atan2(sin_a, cos_a)) % 360.0
+
+
 # d8 top faces are small triangles surrounded by three large neighbors.
 # Zooming the center keeps the printed number and drops most of that shared layout.
 D8_FACE_ZOOM = 0.62

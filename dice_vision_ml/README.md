@@ -68,6 +68,37 @@ python scripts/compare_old_new_face_models.py
 
 `build_reviewed_face_set.py` keeps gold Template/Sample labels and every reviewed crop whose `true_value` is a printed face. Crops marked `None` stay out. It looks up each reviewed crop by id, so a local export can place that file in `candidates` or `review`. `export_onnx.py` skips the rank model when that folder only has face checkpoints. The comparison writes `outputs/old_new_face_compare/summary.json`. Pass the same `--raw` Better Lens folder to the old-vision, compare, and export steps.
 
+## Train face models that also predict upright rotation
+
+Angle labels live in `dice_vision_ml/labels/face_angles.csv`. A crop gets a trusted angle only when the old matcher accepted a face and that face equals the reviewed value. `upright_rotation_deg` is the clockwise turn that makes the printed number read upright. Face value `0` is marked rotationally symmetric and is left out of the angle loss.
+
+From the repo root, with the reviewed crops already built:
+
+```bash
+python scripts/run_face_angle_gpu_train.py --device cuda
+```
+
+That trains all seven ranks, exports ONNX, and writes `dice_vision_ml/models_face_angle/summary.json`. After the run, score the new models with:
+
+```bash
+python scripts/validate_face_angle_models.py
+```
+
+The validation summary is `dice_vision_ml/models_face_angle/validation.json`. Commit the ONNX files, their `.onnx.data` weights, and the JSON or CSV reports.
+
+To review the d12 matcher angles before a retrain:
+
+```bash
+python scripts/build_d12_angle_review.py
+```
+
+That writes review cards under `outputs/d12_angle_review` and a worksheet at `review/d12_angle_review.csv`. Each card shows the original crop, the matcher upright, and the model upright. If the matcher panel is not upright, open the matching angle-pick sheet and write the clockwise angle that is upright. Then apply the worksheet and retrain only the d12:
+
+```bash
+python scripts/apply_d12_angle_review.py
+python scripts/run_face_angle_gpu_train.py --device cuda --rank d12
+```
+
 ## Infer and evaluate
 
 ```bash

@@ -1,0 +1,63 @@
+{
+  "crops": 1617,
+  "trusted_angles": 1533,
+  "trusted_by_rank": {
+    "d10": 161,
+    "d100": 150,
+    "d12": 193,
+    "d20": 384,
+    "d4": 159,
+    "d6": 264,
+    "d8": 222
+  },
+  "skip_reasons": {
+    "face_not_accepted": 83,
+    "accepted_face_differs": 1
+  },
+  "template_median_abs_angle_deg": 0.179,
+  "upright_convention": "clockwise degrees to rotate the 128 crop so the printed number reads upright",
+  "angle_source": "old matcher top_match_angle, kept only when the accepted face equals the reviewed face value",
+  "sweep_comparison": {
+    "compared": 1533,
+    "agree_within_20_deg": 0.1781,
+    "median_delta_deg": 74.957,
+    "per_rank": {
+      "d10": {
+        "compared": 161,
+        "agree_within_20_deg": 0.1304,
+        "median_delta_deg": 90.296
+      },
+      "d100": {
+        "compared": 150,
+        "agree_within_20_deg": 0.28,
+        "median_delta_deg": 61.272
+      },
+      "d12": {
+        "compared": 193,
+        "agree_within_20_deg": 0.1036,
+        "median_delta_deg": 83.842
+      },
+      "d20": {
+        "compared": 384,
+        "agree_within_20_deg": 0.1328,
+        "median_delta_deg": 74.954
+      },
+      "d4": {
+        "compared": 159,
+        "agree_within_20_deg": 0.044,
+        "median_delta_deg": 108.644
+      },
+      "d6": {
+        "compared": 264,
+        "agree_within_20_deg": 0.3636,
+        "median_delta_deg": 34.987
+      },
+      "d8": {
+        "compared": 222,
+        "agree_within_20_deg": 0.1622,
+        "median_delta_deg": 66.379
+      }
+    }
+  },
+  "sweep_used_as_label": false
+}
