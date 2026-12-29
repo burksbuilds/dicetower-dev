@@ -54,6 +54,19 @@ python scripts/export_onnx.py
 
 CPU also works for a smoke run; drop `--device cuda`. Face training starts with a small rotation and widens to a full turn, so a real roll can land at any angle. The printed `best_val_acc_rotated` is the held-out score after those rotations. Rebuild the crop cache before retraining: each d100 sample group now leaves out the minority bottom-left die.
 
+To retrain faces on the reviewed roll crops, rebuild the old-matcher export, then:
+
+```bash
+python scripts/run_old_vision_batch.py --raw "/path/to/04 Better Lens"
+python scripts/compare_mv_ml_faces.py --raw "/path/to/04 Better Lens"
+python scripts/export_mv_training_crops.py --raw "/path/to/04 Better Lens"
+python scripts/build_reviewed_face_set.py
+python dice_vision_ml/scripts/train_stage2_face.py --crops outputs/reviewed_face_crops --skip-prepare --device cuda
+python dice_vision_ml/scripts/export_onnx.py
+```
+
+`build_reviewed_face_set.py` keeps gold Template/Sample labels and every reviewed crop whose `true_value` is a printed face. Crops marked `None` stay out.
+
 ## Infer and evaluate
 
 ```bash
