@@ -15,6 +15,7 @@ data/manifests/
 # Model weights and exports
 models/**
 !models/.gitkeep
+models_reviewed/**
 *.pt
 *.pth
 *.onnx
