@@ -84,6 +84,12 @@ def main() -> None:
         "onnx": exported,
     }
     summary_path = args.out / "summary.json"
+    if args.rank and summary_path.exists():
+        previous = json.loads(summary_path.read_text())
+        for key in ("best_val_face_acc_rotated", "best_val_angle_median_deg", "onnx"):
+            merged = dict(previous.get(key, {}))
+            merged.update(summary[key])
+            summary[key] = merged
     summary_path.write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps(summary, indent=2))
 

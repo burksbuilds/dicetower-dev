@@ -86,6 +86,19 @@ python scripts/validate_face_angle_models.py
 
 The validation summary is `dice_vision_ml/models_face_angle/validation.json`. Commit the ONNX files, their `.onnx.data` weights, and the JSON or CSV reports.
 
+To review the d12 matcher angles before a retrain:
+
+```bash
+python scripts/build_d12_angle_review.py
+```
+
+That writes review cards under `outputs/d12_angle_review` and a worksheet at `review/d12_angle_review.csv`. Each card shows the original crop, the matcher upright, and the model upright. If the matcher panel is not upright, open the matching angle-pick sheet and write the clockwise angle that is upright. Then apply the worksheet and retrain only the d12:
+
+```bash
+python scripts/apply_d12_angle_review.py
+python scripts/run_face_angle_gpu_train.py --device cuda --rank d12
+```
+
 ## Infer and evaluate
 
 ```bash

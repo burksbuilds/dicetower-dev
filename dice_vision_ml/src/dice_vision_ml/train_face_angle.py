@@ -334,6 +334,13 @@ def train_face_angle_models(
             rotation_copies=rotation_copies,
             warm_start=warm,
         )
+    out_dir.mkdir(parents=True, exist_ok=True)
+    metrics_path = out_dir / "face_angle_metrics.json"
+    if metrics_path.exists() and set(ranks) != set(DIE_RANKS):
+        previous = json.loads(metrics_path.read_text())
+        merged = dict(previous.get("per_rank", {}))
+        merged.update(per_rank)
+        per_rank = merged
     metrics = {
         "task": "face_angle",
         "device": device,
@@ -341,6 +348,5 @@ def train_face_angle_models(
         "best_val_angle_median_deg": {rank: item["val_angle_median_deg"] for rank, item in per_rank.items()},
         "per_rank": per_rank,
     }
-    out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "face_angle_metrics.json").write_text(json.dumps(metrics, indent=2))
+    metrics_path.write_text(json.dumps(metrics, indent=2))
     return metrics

@@ -55,6 +55,15 @@ python scripts/run_face_angle_gpu_train.py --device cuda
 python scripts/validate_face_angle_models.py
 ```
 
+If the d12 angles need a manual check, build the review crops, fill `review/d12_angle_review.csv`, apply the corrections, and retrain only the d12:
+
+```bash
+python scripts/build_d12_angle_review.py
+python scripts/apply_d12_angle_review.py
+python scripts/run_face_angle_gpu_train.py --device cuda --rank d12
+python scripts/validate_face_angle_models.py
+```
+
 Push the new exports and reports:
 
 ```bash
