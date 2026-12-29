@@ -1,0 +1,127 @@
+{
+  "split": "held-out validation rows",
+  "val_crops": 323,
+  "models": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_vision_ml\\models_face_angle",
+  "held_out": {
+    "images_scored": 1292,
+    "face_acc": 0.9977,
+    "face_acc_after_predicted_upright": 0.9946,
+    "angle_count": 1216,
+    "angle_median_deg": 4.274,
+    "angle_within_15_deg": 0.8832,
+    "angle_within_30_deg": 0.9359,
+    "baseline_face_acc": 0.9938,
+    "per_rank": {
+      "d10": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 1.0,
+        "angle_count": 116,
+        "angle_median_deg": 3.516,
+        "angle_within_15_deg": 0.9569
+      },
+      "d100": {
+        "face_acc": 0.9792,
+        "face_acc_after_predicted_upright": 0.9583,
+        "angle_count": 116,
+        "angle_median_deg": 2.367,
+        "angle_within_15_deg": 1.0
+      },
+      "d12": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 0.9943,
+        "angle_count": 168,
+        "angle_median_deg": 21.414,
+        "angle_within_15_deg": 0.369
+      },
+      "d20": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 1.0,
+        "angle_count": 300,
+        "angle_median_deg": 6.672,
+        "angle_within_15_deg": 0.8967
+      },
+      "d4": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 1.0,
+        "angle_count": 128,
+        "angle_median_deg": 2.578,
+        "angle_within_15_deg": 1.0
+      },
+      "d6": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 1.0,
+        "angle_count": 208,
+        "angle_median_deg": 2.597,
+        "angle_within_15_deg": 1.0
+      },
+      "d8": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 1.0,
+        "angle_count": 180,
+        "angle_median_deg": 4.088,
+        "angle_within_15_deg": 1.0
+      }
+    }
+  },
+  "all_reviewed": {
+    "images_scored": 6468,
+    "face_acc": 0.9971,
+    "face_acc_after_predicted_upright": 0.9944,
+    "angle_count": 6028,
+    "angle_median_deg": 3.764,
+    "angle_within_15_deg": 0.8859,
+    "angle_within_30_deg": 0.9466,
+    "baseline_face_acc": null,
+    "per_rank": {
+      "d10": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 1.0,
+        "angle_count": 592,
+        "angle_median_deg": 2.756,
+        "angle_within_15_deg": 0.9865
+      },
+      "d100": {
+        "face_acc": 0.9815,
+        "face_acc_after_predicted_upright": 0.9702,
+        "angle_count": 548,
+        "angle_median_deg": 2.289,
+        "angle_within_15_deg": 0.9982
+      },
+      "d12": {
+        "face_acc": 0.9988,
+        "face_acc_after_predicted_upright": 0.9942,
+        "angle_count": 772,
+        "angle_median_deg": 20.275,
+        "angle_within_15_deg": 0.3873
+      },
+      "d20": {
+        "face_acc": 0.9975,
+        "face_acc_after_predicted_upright": 0.995,
+        "angle_count": 1536,
+        "angle_median_deg": 5.883,
+        "angle_within_15_deg": 0.8861
+      },
+      "d4": {
+        "face_acc": 0.9985,
+        "face_acc_after_predicted_upright": 1.0,
+        "angle_count": 636,
+        "angle_median_deg": 2.447,
+        "angle_within_15_deg": 0.9984
+      },
+      "d6": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 1.0,
+        "angle_count": 1056,
+        "angle_median_deg": 2.322,
+        "angle_within_15_deg": 0.9943
+      },
+      "d8": {
+        "face_acc": 1.0,
+        "face_acc_after_predicted_upright": 0.9978,
+        "angle_count": 888,
+        "angle_median_deg": 3.99,
+        "angle_within_15_deg": 0.973
+      }
+    }
+  }
+}
