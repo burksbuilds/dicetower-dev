@@ -34,7 +34,7 @@ class DieImagingSettings:
         brightnesses = np.zeros((256,1),dtype=np.float32)
         for sample in samples:
             sample_mask = sample.get_sample_mask()
-            brightnesses = np.add(brightnesses,cv.calcHist([sample.image_hls[:,:,1]],[0], sample_mask,[256],[0,256]))
+            brightnesses = np.add(brightnesses, cv.calcHist([sample.image_hls[:,:,1]],[0], sample_mask,[256],[0,256]).reshape(256, 1))
         brightnesses = brightnesses / np.sum(brightnesses)
         brightnesses_cum = np.cumsum(brightnesses)
 
@@ -76,7 +76,7 @@ class DieImagingSettings:
                                               max(DieImagingSettings.__hue_brightness_upper_threshold,255-settings.number_brightness))
             hue_mask = cv.bitwise_and(sample_mask,body_brightness_mask)
             hue_mask = cv.morphologyEx(hue_mask,cv.MORPH_ERODE,get_kernel(3),iterations=2) #edges might have weird colors, white, or black
-            hues = np.add(hues,cv.calcHist([sample.image_hls[:,:,0]],[0],hue_mask,[180],[0,180]))
+            hues = np.add(hues, cv.calcHist([sample.image_hls[:,:,0]],[0], hue_mask, [180], [0, 180]).reshape(180, 1))
             if log_level >= LOG_LEVEL_VERBOSE:
                     plt.subplot(2,3,1)
                     plt.imshow(sample.image)
@@ -131,11 +131,11 @@ class DieImagingSettings:
                                               max(DieImagingSettings.__hue_brightness_upper_limit,255-settings.number_brightness))
             hue_mask = cv.bitwise_and(hue_mask_raw,body_brightness_mask)
             die_body_mask = cv.morphologyEx(cv.bitwise_and(hue_mask,sample_mask),cv.MORPH_CLOSE,get_kernel(3),iterations=1)
-            body_brightnesses = np.add(body_brightnesses,cv.calcHist([sample.image_hls[:,:,1]],[0], die_body_mask,[256],[0,256]))
+            body_brightnesses = np.add(body_brightnesses, cv.calcHist([sample.image_hls[:,:,1]],[0], die_body_mask, [256], [0, 256]).reshape(256, 1))
             die_number_mask = cv.morphologyEx(cv.bitwise_and(cv.bitwise_not(hue_mask),
                                                             cv.morphologyEx(sample_mask,cv.MORPH_ERODE,get_kernel(5),iterations=3)),
                                             cv.MORPH_OPEN,get_kernel(3),iterations=1) #remove noise at the edge of the sample area
-            number_brightnesses = np.add(number_brightnesses,cv.calcHist([sample.image_hls[:,:,1]],[0], die_number_mask,[256],[0,256]))
+            number_brightnesses = np.add(number_brightnesses, cv.calcHist([sample.image_hls[:,:,1]],[0], die_number_mask, [256], [0, 256]).reshape(256, 1))
 
             if log_level >= LOG_LEVEL_VERBOSE:
                 plt.subplot(2,4,1)

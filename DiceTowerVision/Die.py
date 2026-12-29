@@ -91,9 +91,10 @@ class Die:
         
     def get_color_mask_from_image(self, image_hls, roi_mask=None, log_level=LOG_LEVEL_FATAL):
         hues = image_hls[:,:,0]
-        if roi_mask is not None:
-            hues = cv.bitwise_and(hues, roi_mask)
         hue_mask = get_hue_mask(hues,self.imaging_settings.hue_start,self.imaging_settings.hue_end, self.__hue_detection_margin)
+        if roi_mask is not None:
+            # Keep hue 0 pixels outside the tray from matching a red die.
+            hue_mask = cv.bitwise_and(hue_mask, roi_mask)
         # _, body_brightness_mask = get_brightness_masks(image_hls,self.imaging_settings["number_brightness"], self.imaging_settings["brightness_threshold"])
         _, brightness_mask = cv.threshold(image_hls[:,:,1],DieFaceSample.backround_brightness_threshold,255, cv.THRESH_BINARY)
         body_mask = cv.bitwise_and(hue_mask, brightness_mask)

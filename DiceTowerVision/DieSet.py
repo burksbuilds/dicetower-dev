@@ -83,7 +83,7 @@ class DieSet:
         #_, foreground_mask = cv.threshold(image_HLS[:,:,1],DieFaceSample.backround_brightness_threshold,255,cv.THRESH_BINARY)
 
         
-        rolls_remaining = rolls
+        rolls_remaining = None if rolls is None else dict(rolls)
         if rolls_remaining is None:
             rolls_remaining = dict.fromkeys(self.dies.keys(),-1)
         die_location_mask = cv.copyTo(roi_mask,None)
@@ -99,7 +99,7 @@ class DieSet:
             die_color_masks[die_name] = self.dies[die_name].get_color_mask_from_image(image_HLS, roi_mask,log_level=log_level)
 
         dies_to_match = [self.dies[die_name] for die_name in rolls_remaining.keys()]
-        while True:
+        while dies_to_match:
             die_matches = [m for m in self.__yield_potential_matches_from_image(dies_to_match,die_color_masks, die_location_mask,log_level)]
             die_confidence_scores = np.array([m.confidence for m in die_matches])
             for die_match in die_matches:
@@ -118,6 +118,8 @@ class DieSet:
                 break
 
             rolls_remaining[best_die_match.die.name] -= 1
+            if rolls_remaining[best_die_match.die.name] == 0:
+                dies_to_match = [die for die in dies_to_match if die.name != best_die_match.die.name]
             die_mask_radius = int(best_die_match.die.imaging_settings.average_circumscribed_radius*(1-(1-best_die_match.die.geometry.enscribed_perimeter_ratio)/2))
 
             sample = best_die_match.die.get_sample_at_point_from_image(image_RGB, best_die_match.point, image_HLS, mask=None, log_level=log_level)
