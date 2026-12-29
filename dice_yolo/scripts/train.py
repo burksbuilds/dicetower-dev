@@ -6,9 +6,11 @@ from __future__ import annotations
 import argparse
 import json
 import shutil
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys_path_root = ROOT / "dice_yolo"
 DEFAULT_RESULTS = ROOT / "dice_yolo" / "results"
 DEFAULT_RUNS = ROOT / "dice_yolo" / "runs"
 
@@ -32,6 +34,12 @@ def main() -> None:
         from ultralytics import YOLO
     except ModuleNotFoundError as exc:
         raise SystemExit("Install ultralytics first: pip install -r dice_yolo/requirements.txt") from exc
+
+    sys.path.insert(0, str(sys_path_root))
+    from cuda_nms import enable_cuda_nms_fallback
+
+    if str(args.device).startswith("cuda") or str(args.device) == "0":
+        enable_cuda_nms_fallback()
 
     model = YOLO(args.model)
     train_result = model.train(

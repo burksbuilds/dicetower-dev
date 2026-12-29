@@ -10,7 +10,7 @@ Labels come from the old matcher centers. They are pseudo-labels, so a matcher m
 pip install -r dice_yolo/requirements.txt
 ```
 
-Install the CUDA build of PyTorch first if this machine trains on a GPU. Torch and torchvision must be a matching pair. If `import torchvision` fails with `torchvision::nms`, reinstall both from the same CUDA wheel set, then reinstall `dice_yolo/requirements.txt`.
+Install the CUDA build of PyTorch first if this machine trains on a GPU. Torch and torchvision must be a matching pair. If torchvision is the CPU build, training can start and then fail on the first validation pass with `torchvision::nms` missing for CUDA. The train script falls back to Ultralytics NMS in that case. To install the matching CUDA torchvision, reinstall torch and torchvision from the same CUDA wheel index.
 
 ## Train on the workstation GPU
 

@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "dice_yolo"))
 
+from cuda_nms import enable_cuda_nms_fallback  # noqa: E402
 from labels import DIE_RANKS  # noqa: E402
 
 DEFAULT_RESULTS = ROOT / "dice_yolo" / "results"
@@ -107,6 +108,8 @@ def main() -> None:
         from ultralytics import YOLO
     except ModuleNotFoundError as exc:
         raise SystemExit("Install ultralytics first: pip install -r dice_yolo/requirements.txt") from exc
+
+    enable_cuda_nms_fallback()
 
     report = {}
     for task, override in (("any_die", args.any_weights), ("rank", args.rank_weights)):
