@@ -40,4 +40,4 @@ python dice_vision_ml/scripts/export_onnx.py --models dice_vision_ml/models_revi
 python scripts/compare_old_new_face_models.py
 ```
 
-Pass the same `--raw` Better Lens folder to the first three commands. `outputs/mv_training_crops/summary.json` should report 766 gold crops, 590 candidates, and 271 review crops. Training uses CUDA when `--device cuda` is set. The comparison report is `outputs/old_new_face_compare/summary.json`.
+Pass the same `--raw` Better Lens folder to the first three commands. Keep every `dice_vision_ml/models/*.onnx` file together with its matching `*.onnx.data` weights file. `outputs/mv_training_crops/summary.json` should report 766 gold crops, 590 candidates, and 271 review crops, and it should skip 177 dice from the three junk `Rolls/New` frames. Training uses CUDA when `--device cuda` is set. The comparison report is `outputs/old_new_face_compare/summary.json`.

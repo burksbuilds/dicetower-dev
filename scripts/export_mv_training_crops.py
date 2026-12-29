@@ -28,7 +28,7 @@ sys.path.insert(0, str(ROOT / "dice_vision_ml" / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from compare_mv_ml_faces import crop_die  # noqa: E402
-from run_old_vision_batch import DEFAULT_RAW, build_die_set, build_roi  # noqa: E402
+from run_old_vision_batch import DEFAULT_RAW, build_die_set, build_roi, posix_rel  # noqa: E402
 
 DEFAULT_COMPARE = ROOT / "outputs" / "mv_ml_compare" / "comparison.json"
 DEFAULT_OUT = ROOT / "outputs" / "mv_training_crops"
@@ -41,8 +41,8 @@ JUNK_NEW = {
 
 
 def crop_id(row: dict) -> str:
-    stem = Path(row["path"]).stem.replace(" ", "_")
-    split = row["split"].replace("/", "_").lower()
+    stem = Path(posix_rel(row["path"])).stem.replace(" ", "_")
+    split = posix_rel(row["split"]).replace("/", "_").lower()
     return f"{split}_{stem}_die{row['die_index']}"
 
 
@@ -110,6 +110,9 @@ def main() -> None:
     if not args.comparison.exists():
         raise SystemExit(f"Comparison file not found: {args.comparison}")
     rows = json.loads(args.comparison.read_text())["dice"]
+    for row in rows:
+        row["path"] = posix_rel(row["path"])
+        row["split"] = posix_rel(row["split"])
     minority = minority_d100_ids(rows)
 
     print("building die set for crop radii", flush=True)

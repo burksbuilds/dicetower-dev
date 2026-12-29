@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from dice_vision_ml.infer import DiceReader, _preprocess, _softmax  # noqa: E402
 from dice_vision_ml.labels import FACE_VALUES  # noqa: E402
 from dice_vision_ml.models import prepare_face_crop  # noqa: E402
-from run_old_vision_batch import DEFAULT_RAW, build_die_set, build_roi  # noqa: E402
+from run_old_vision_batch import DEFAULT_RAW, build_die_set, build_roi, posix_rel  # noqa: E402
 
 DEFAULT_MV = ROOT / "outputs" / "old_vision" / "results.json"
 DEFAULT_OUT = ROOT / "outputs" / "mv_ml_compare"
@@ -198,7 +198,8 @@ def main() -> None:
     for image_row in images:
         if image_row.get("error") or not image_row.get("dice"):
             continue
-        image_path = args.raw / image_row["path"]
+        rel_path = posix_rel(image_row["path"])
+        image_path = args.raw / rel_path
         image = cv.imread(str(image_path), cv.IMREAD_COLOR)
         if image is None:
             continue
@@ -210,14 +211,14 @@ def main() -> None:
             flags = classify_row(die["face_guess"], face, die["face_confidence"], face_conf, args.gap)
             crop_path = ""
             if flags["flagged"]:
-                stem = Path(image_row["path"]).stem.replace(" ", "_")
-                crop_name = f"{image_row['split'].replace('/', '_')}_{stem}_die{index}.png"
-                crop_path = str((crop_dir / crop_name).relative_to(args.out))
+                stem = Path(rel_path).stem.replace(" ", "_")
+                crop_name = f"{posix_rel(image_row['split']).replace('/', '_')}_{stem}_die{index}.png"
+                crop_path = str((crop_dir / crop_name).relative_to(args.out)).replace("\\", "/")
                 cv.imwrite(str(crop_dir / crop_name), crop)
             rows.append(
                 {
-                    "path": image_row["path"],
-                    "split": image_row["split"],
+                    "path": rel_path,
+                    "split": posix_rel(image_row["split"]),
                     "die_index": index,
                     "mv_rank": rank,
                     "ml_rank": rank_guess,
