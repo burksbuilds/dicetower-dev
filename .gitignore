@@ -152,5 +152,9 @@ cython_debug/
 #.idea/
 *.jpg
 outputs/
+dice_yolo/work/
+dice_yolo/runs/
+yolo11n.pt
+yolo*.pt
 
 /DiceTowerVision/STservo_sdk
