@@ -1,0 +1,9 @@
+# Local training cache and Ultralytics run folders.
+work/
+runs/
+*.pt
+*.pth
+
+# Keep the pushed comparison artifacts.
+!results/
+!results/**

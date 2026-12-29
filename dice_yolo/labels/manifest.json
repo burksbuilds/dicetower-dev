@@ -1,0 +1,4160 @@
+[
+  {
+    "path": "Templates/D10 (A) (1).jpg",
+    "stem": "Templates__D10_(A)_(1)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (10).jpg",
+    "stem": "Templates__D10_(A)_(10)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (2).jpg",
+    "stem": "Templates__D10_(A)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (3).jpg",
+    "stem": "Templates__D10_(A)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (4).jpg",
+    "stem": "Templates__D10_(A)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (5).jpg",
+    "stem": "Templates__D10_(A)_(5)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (6).jpg",
+    "stem": "Templates__D10_(A)_(6)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (7).jpg",
+    "stem": "Templates__D10_(A)_(7)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (8).jpg",
+    "stem": "Templates__D10_(A)_(8)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D10 (A) (9).jpg",
+    "stem": "Templates__D10_(A)_(9)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (0).jpg",
+    "stem": "Templates__D100_(A)_(0)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (1).jpg",
+    "stem": "Templates__D100_(A)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (2).jpg",
+    "stem": "Templates__D100_(A)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (3).jpg",
+    "stem": "Templates__D100_(A)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (4).jpg",
+    "stem": "Templates__D100_(A)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (5).jpg",
+    "stem": "Templates__D100_(A)_(5)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (6).jpg",
+    "stem": "Templates__D100_(A)_(6)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (7).jpg",
+    "stem": "Templates__D100_(A)_(7)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (8).jpg",
+    "stem": "Templates__D100_(A)_(8)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D100 (A) (9).jpg",
+    "stem": "Templates__D100_(A)_(9)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (1).jpg",
+    "stem": "Templates__D12_(A)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (10).jpg",
+    "stem": "Templates__D12_(A)_(10)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (11).jpg",
+    "stem": "Templates__D12_(A)_(11)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (12).jpg",
+    "stem": "Templates__D12_(A)_(12)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (2).jpg",
+    "stem": "Templates__D12_(A)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (3).jpg",
+    "stem": "Templates__D12_(A)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (4).jpg",
+    "stem": "Templates__D12_(A)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (5).jpg",
+    "stem": "Templates__D12_(A)_(5)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (6).jpg",
+    "stem": "Templates__D12_(A)_(6)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (7).jpg",
+    "stem": "Templates__D12_(A)_(7)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (8).jpg",
+    "stem": "Templates__D12_(A)_(8)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D12 (A) (9).jpg",
+    "stem": "Templates__D12_(A)_(9)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (1).jpg",
+    "stem": "Templates__D20_(A)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (10).jpg",
+    "stem": "Templates__D20_(A)_(10)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (11).jpg",
+    "stem": "Templates__D20_(A)_(11)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (12).jpg",
+    "stem": "Templates__D20_(A)_(12)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (13).jpg",
+    "stem": "Templates__D20_(A)_(13)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (14).jpg",
+    "stem": "Templates__D20_(A)_(14)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (15).jpg",
+    "stem": "Templates__D20_(A)_(15)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (16).jpg",
+    "stem": "Templates__D20_(A)_(16)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (17).jpg",
+    "stem": "Templates__D20_(A)_(17)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (18).jpg",
+    "stem": "Templates__D20_(A)_(18)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (19).jpg",
+    "stem": "Templates__D20_(A)_(19)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (2).jpg",
+    "stem": "Templates__D20_(A)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (20).jpg",
+    "stem": "Templates__D20_(A)_(20)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (3).jpg",
+    "stem": "Templates__D20_(A)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (4).jpg",
+    "stem": "Templates__D20_(A)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (5).jpg",
+    "stem": "Templates__D20_(A)_(5)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (6).jpg",
+    "stem": "Templates__D20_(A)_(6)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (7).jpg",
+    "stem": "Templates__D20_(A)_(7)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (8).jpg",
+    "stem": "Templates__D20_(A)_(8)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D20 (A) (9).jpg",
+    "stem": "Templates__D20_(A)_(9)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (A) (1).jpg",
+    "stem": "Templates__D4_(A)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (A) (2).jpg",
+    "stem": "Templates__D4_(A)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (A) (3).jpg",
+    "stem": "Templates__D4_(A)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (A) (4).jpg",
+    "stem": "Templates__D4_(A)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (B) (1).jpg",
+    "stem": "Templates__D4_(B)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (B) (2).jpg",
+    "stem": "Templates__D4_(B)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (B) (3).jpg",
+    "stem": "Templates__D4_(B)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (B) (4).jpg",
+    "stem": "Templates__D4_(B)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (C) (1).jpg",
+    "stem": "Templates__D4_(C)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (C) (2).jpg",
+    "stem": "Templates__D4_(C)_(2)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (C) (3).jpg",
+    "stem": "Templates__D4_(C)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (C) (4).jpg",
+    "stem": "Templates__D4_(C)_(4)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (D) (1).jpg",
+    "stem": "Templates__D4_(D)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (D) (2).jpg",
+    "stem": "Templates__D4_(D)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (D) (3).jpg",
+    "stem": "Templates__D4_(D)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (D) (4).jpg",
+    "stem": "Templates__D4_(D)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (E) (1).jpg",
+    "stem": "Templates__D4_(E)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (E) (2).jpg",
+    "stem": "Templates__D4_(E)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (E) (3).jpg",
+    "stem": "Templates__D4_(E)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D4 (E) (4).jpg",
+    "stem": "Templates__D4_(E)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D6 (A) (1).jpg",
+    "stem": "Templates__D6_(A)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D6 (A) (2).jpg",
+    "stem": "Templates__D6_(A)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D6 (A) (3).jpg",
+    "stem": "Templates__D6_(A)_(3)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D6 (A) (4).jpg",
+    "stem": "Templates__D6_(A)_(4)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D6 (A) (5).jpg",
+    "stem": "Templates__D6_(A)_(5)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D6 (A) (6).jpg",
+    "stem": "Templates__D6_(A)_(6)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D8 (A) (1).jpg",
+    "stem": "Templates__D8_(A)_(1)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D8 (A) (2).jpg",
+    "stem": "Templates__D8_(A)_(2)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D8 (A) (3).jpg",
+    "stem": "Templates__D8_(A)_(3)",
+    "split": "Templates",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D8 (A) (4).jpg",
+    "stem": "Templates__D8_(A)_(4)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D8 (A) (5).jpg",
+    "stem": "Templates__D8_(A)_(5)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D8 (A) (6).jpg",
+    "stem": "Templates__D8_(A)_(6)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D8 (A) (7).jpg",
+    "stem": "Templates__D8_(A)_(7)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Templates/D8 (A) (8).jpg",
+    "stem": "Templates__D8_(A)_(8)",
+    "split": "Templates",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-0 (1).jpg",
+    "stem": "Samples__D10__Group_D10-0_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-0 (2).jpg",
+    "stem": "Samples__D10__Group_D10-0_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-1 (1).jpg",
+    "stem": "Samples__D10__Group_D10-1_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-1 (2).jpg",
+    "stem": "Samples__D10__Group_D10-1_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-3 (1).jpg",
+    "stem": "Samples__D10__Group_D10-3_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-3 (2).jpg",
+    "stem": "Samples__D10__Group_D10-3_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-4 (1).jpg",
+    "stem": "Samples__D10__Group_D10-4_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-4 (2).jpg",
+    "stem": "Samples__D10__Group_D10-4_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-5 (1).jpg",
+    "stem": "Samples__D10__Group_D10-5_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-5 (2).jpg",
+    "stem": "Samples__D10__Group_D10-5_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-6 (1).jpg",
+    "stem": "Samples__D10__Group_D10-6_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-6 (2).jpg",
+    "stem": "Samples__D10__Group_D10-6_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-7 (1).jpg",
+    "stem": "Samples__D10__Group_D10-7_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-7 (2).jpg",
+    "stem": "Samples__D10__Group_D10-7_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-8 (1).jpg",
+    "stem": "Samples__D10__Group_D10-8_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-8 (2).jpg",
+    "stem": "Samples__D10__Group_D10-8_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-9 (1).jpg",
+    "stem": "Samples__D10__Group_D10-9_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/Group D10-9 (2).jpg",
+    "stem": "Samples__D10__Group_D10-9_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/GroupD10-2 (1).jpg",
+    "stem": "Samples__D10__GroupD10-2_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D10/GroupD10-2 (2).jpg",
+    "stem": "Samples__D10__GroupD10-2_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-0 (1).jpg",
+    "stem": "Samples__D100__Group_D100-0_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-0 (2).jpg",
+    "stem": "Samples__D100__Group_D100-0_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-10 (1).jpg",
+    "stem": "Samples__D100__Group_D100-10_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-10 (2).jpg",
+    "stem": "Samples__D100__Group_D100-10_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-20 (1).jpg",
+    "stem": "Samples__D100__Group_D100-20_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-20 (2).jpg",
+    "stem": "Samples__D100__Group_D100-20_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-30 (1).jpg",
+    "stem": "Samples__D100__Group_D100-30_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-30 (2).jpg",
+    "stem": "Samples__D100__Group_D100-30_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-40 (1).jpg",
+    "stem": "Samples__D100__Group_D100-40_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-40 (2).jpg",
+    "stem": "Samples__D100__Group_D100-40_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-50 (1).jpg",
+    "stem": "Samples__D100__Group_D100-50_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-50 (2).jpg",
+    "stem": "Samples__D100__Group_D100-50_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-60 (1).jpg",
+    "stem": "Samples__D100__Group_D100-60_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-60 (2).jpg",
+    "stem": "Samples__D100__Group_D100-60_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-70 (1).jpg",
+    "stem": "Samples__D100__Group_D100-70_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-70 (2).jpg",
+    "stem": "Samples__D100__Group_D100-70_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-80 (1).jpg",
+    "stem": "Samples__D100__Group_D100-80_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-80 (2).jpg",
+    "stem": "Samples__D100__Group_D100-80_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-90 (1).jpg",
+    "stem": "Samples__D100__Group_D100-90_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D100/Group D100-90 (2).jpg",
+    "stem": "Samples__D100__Group_D100-90_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-1 (1).jpg",
+    "stem": "Samples__D12__Group_D12-1_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-1 (2).jpg",
+    "stem": "Samples__D12__Group_D12-1_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-10 (1).jpg",
+    "stem": "Samples__D12__Group_D12-10_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-10 (2).jpg",
+    "stem": "Samples__D12__Group_D12-10_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-11 (1).jpg",
+    "stem": "Samples__D12__Group_D12-11_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-11 (2).jpg",
+    "stem": "Samples__D12__Group_D12-11_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-12 (1).jpg",
+    "stem": "Samples__D12__Group_D12-12_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-12 (2).jpg",
+    "stem": "Samples__D12__Group_D12-12_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-2 (1).jpg",
+    "stem": "Samples__D12__Group_D12-2_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-2 (2).jpg",
+    "stem": "Samples__D12__Group_D12-2_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-3 (1).jpg",
+    "stem": "Samples__D12__Group_D12-3_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-3 (2).jpg",
+    "stem": "Samples__D12__Group_D12-3_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-4 (1).jpg",
+    "stem": "Samples__D12__Group_D12-4_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-4 (2).jpg",
+    "stem": "Samples__D12__Group_D12-4_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-5 (1).jpg",
+    "stem": "Samples__D12__Group_D12-5_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-5 (2).jpg",
+    "stem": "Samples__D12__Group_D12-5_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-6 (1).jpg",
+    "stem": "Samples__D12__Group_D12-6_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-6 (2).jpg",
+    "stem": "Samples__D12__Group_D12-6_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-7 (1).jpg",
+    "stem": "Samples__D12__Group_D12-7_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-7 (2).jpg",
+    "stem": "Samples__D12__Group_D12-7_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-8 (1).jpg",
+    "stem": "Samples__D12__Group_D12-8_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-8 (2).jpg",
+    "stem": "Samples__D12__Group_D12-8_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-9 (1).jpg",
+    "stem": "Samples__D12__Group_D12-9_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D12/Group D12-9 (2).jpg",
+    "stem": "Samples__D12__Group_D12-9_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Gorup D20-13 (1).jpg",
+    "stem": "Samples__D20__Gorup_D20-13_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Gorup D20-13 (2).jpg",
+    "stem": "Samples__D20__Gorup_D20-13_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-1 (1).jpg",
+    "stem": "Samples__D20__Group_D20-1_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-1 (2).jpg",
+    "stem": "Samples__D20__Group_D20-1_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-10 (1).jpg",
+    "stem": "Samples__D20__Group_D20-10_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-10 (2).jpg",
+    "stem": "Samples__D20__Group_D20-10_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-11 (1).jpg",
+    "stem": "Samples__D20__Group_D20-11_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-11 (2).jpg",
+    "stem": "Samples__D20__Group_D20-11_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-12 (1).jpg",
+    "stem": "Samples__D20__Group_D20-12_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-12 (2).jpg",
+    "stem": "Samples__D20__Group_D20-12_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-14 (1).jpg",
+    "stem": "Samples__D20__Group_D20-14_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-14 (2).jpg",
+    "stem": "Samples__D20__Group_D20-14_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-15 (1).jpg",
+    "stem": "Samples__D20__Group_D20-15_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-15 (2).jpg",
+    "stem": "Samples__D20__Group_D20-15_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-16 (1).jpg",
+    "stem": "Samples__D20__Group_D20-16_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-16 (2).jpg",
+    "stem": "Samples__D20__Group_D20-16_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-17 (1).jpg",
+    "stem": "Samples__D20__Group_D20-17_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-17 (2).jpg",
+    "stem": "Samples__D20__Group_D20-17_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-18 (1).jpg",
+    "stem": "Samples__D20__Group_D20-18_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-18 (2).jpg",
+    "stem": "Samples__D20__Group_D20-18_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-19 (1).jpg",
+    "stem": "Samples__D20__Group_D20-19_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-19 (2).jpg",
+    "stem": "Samples__D20__Group_D20-19_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-2 (1).jpg",
+    "stem": "Samples__D20__Group_D20-2_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-2 (2).jpg",
+    "stem": "Samples__D20__Group_D20-2_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-20 (1).jpg",
+    "stem": "Samples__D20__Group_D20-20_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-20 (2).jpg",
+    "stem": "Samples__D20__Group_D20-20_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-3 (1).jpg",
+    "stem": "Samples__D20__Group_D20-3_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-3 (2).jpg",
+    "stem": "Samples__D20__Group_D20-3_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-4 (1).jpg",
+    "stem": "Samples__D20__Group_D20-4_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-4 (2).jpg",
+    "stem": "Samples__D20__Group_D20-4_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-5 (1).jpg",
+    "stem": "Samples__D20__Group_D20-5_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-5 (2).jpg",
+    "stem": "Samples__D20__Group_D20-5_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-6 (1).jpg",
+    "stem": "Samples__D20__Group_D20-6_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-6 (2).jpg",
+    "stem": "Samples__D20__Group_D20-6_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-7 (1).jpg",
+    "stem": "Samples__D20__Group_D20-7_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-7 (2).jpg",
+    "stem": "Samples__D20__Group_D20-7_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-8 (1).jpg",
+    "stem": "Samples__D20__Group_D20-8_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-8 (2).jpg",
+    "stem": "Samples__D20__Group_D20-8_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-9 (1).jpg",
+    "stem": "Samples__D20__Group_D20-9_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D20/Group D20-9 (2).jpg",
+    "stem": "Samples__D20__Group_D20-9_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D4/Group D4-1 (1).jpg",
+    "stem": "Samples__D4__Group_D4-1_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D4/Group D4-1 (2).jpg",
+    "stem": "Samples__D4__Group_D4-1_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D4/Group D4-2 (1).jpg",
+    "stem": "Samples__D4__Group_D4-2_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D4/Group D4-2 (2).jpg",
+    "stem": "Samples__D4__Group_D4-2_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D4/Group D4-3 (1).jpg",
+    "stem": "Samples__D4__Group_D4-3_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D4/Group D4-3 (2).jpg",
+    "stem": "Samples__D4__Group_D4-3_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D4/Group D4-4 (1).jpg",
+    "stem": "Samples__D4__Group_D4-4_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D4/Group D4-4 (2).jpg",
+    "stem": "Samples__D4__Group_D4-4_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-1 (1).jpg",
+    "stem": "Samples__D6__Group_D6-1_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-1 (2).jpg",
+    "stem": "Samples__D6__Group_D6-1_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-2 (1).jpg",
+    "stem": "Samples__D6__Group_D6-2_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-2 (2).jpg",
+    "stem": "Samples__D6__Group_D6-2_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-3 (1).jpg",
+    "stem": "Samples__D6__Group_D6-3_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-3 (2).jpg",
+    "stem": "Samples__D6__Group_D6-3_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-4 (1).jpg",
+    "stem": "Samples__D6__Group_D6-4_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-4 (2).jpg",
+    "stem": "Samples__D6__Group_D6-4_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-5 (1).jpg",
+    "stem": "Samples__D6__Group_D6-5_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-5 (2).jpg",
+    "stem": "Samples__D6__Group_D6-5_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-6 (1).jpg",
+    "stem": "Samples__D6__Group_D6-6_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D6/Group D6-6 (2).jpg",
+    "stem": "Samples__D6__Group_D6-6_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-1 (1).jpg",
+    "stem": "Samples__D8__Group_D8-1_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-1 (2).jpg",
+    "stem": "Samples__D8__Group_D8-1_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-2 (1).jpg",
+    "stem": "Samples__D8__Group_D8-2_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-2 (2).jpg",
+    "stem": "Samples__D8__Group_D8-2_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-3 (1).jpg",
+    "stem": "Samples__D8__Group_D8-3_(1)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-3 (2).jpg",
+    "stem": "Samples__D8__Group_D8-3_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-4 (1).jpg",
+    "stem": "Samples__D8__Group_D8-4_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-4 (2).jpg",
+    "stem": "Samples__D8__Group_D8-4_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-5 (1).jpg",
+    "stem": "Samples__D8__Group_D8-5_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-5 (2).jpg",
+    "stem": "Samples__D8__Group_D8-5_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-6 (1).jpg",
+    "stem": "Samples__D8__Group_D8-6_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-6 (2).jpg",
+    "stem": "Samples__D8__Group_D8-6_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-7 (1).jpg",
+    "stem": "Samples__D8__Group_D8-7_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-7 (2).jpg",
+    "stem": "Samples__D8__Group_D8-7_(2)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-8 (1).jpg",
+    "stem": "Samples__D8__Group_D8-8_(1)",
+    "split": "Samples",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Samples/D8/Group D8-8 (2).jpg",
+    "stem": "Samples__D8__Group_D8-8_(2)",
+    "split": "Samples",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (1).jpg",
+    "stem": "Rolls__2d20_(1)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (10).jpg",
+    "stem": "Rolls__2d20_(10)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (11).jpg",
+    "stem": "Rolls__2d20_(11)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (12).jpg",
+    "stem": "Rolls__2d20_(12)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (13).jpg",
+    "stem": "Rolls__2d20_(13)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (14).jpg",
+    "stem": "Rolls__2d20_(14)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (15).jpg",
+    "stem": "Rolls__2d20_(15)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (16).jpg",
+    "stem": "Rolls__2d20_(16)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (17).jpg",
+    "stem": "Rolls__2d20_(17)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (18).jpg",
+    "stem": "Rolls__2d20_(18)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (19).jpg",
+    "stem": "Rolls__2d20_(19)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (2).jpg",
+    "stem": "Rolls__2d20_(2)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (20).jpg",
+    "stem": "Rolls__2d20_(20)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (3).jpg",
+    "stem": "Rolls__2d20_(3)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (4).jpg",
+    "stem": "Rolls__2d20_(4)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (5).jpg",
+    "stem": "Rolls__2d20_(5)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (6).jpg",
+    "stem": "Rolls__2d20_(6)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (7).jpg",
+    "stem": "Rolls__2d20_(7)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (8).jpg",
+    "stem": "Rolls__2d20_(8)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/2d20 (9).jpg",
+    "stem": "Rolls__2d20_(9)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (1).jpg",
+    "stem": "Rolls__4d4_(1)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (10).jpg",
+    "stem": "Rolls__4d4_(10)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (2).jpg",
+    "stem": "Rolls__4d4_(2)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (3).jpg",
+    "stem": "Rolls__4d4_(3)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (4).jpg",
+    "stem": "Rolls__4d4_(4)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (5).jpg",
+    "stem": "Rolls__4d4_(5)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (6).jpg",
+    "stem": "Rolls__4d4_(6)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (7).jpg",
+    "stem": "Rolls__4d4_(7)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (8).jpg",
+    "stem": "Rolls__4d4_(8)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/4d4 (9).jpg",
+    "stem": "Rolls__4d4_(9)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (1).jpg",
+    "stem": "Rolls__5d6_(1)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (10).jpg",
+    "stem": "Rolls__5d6_(10)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (2).jpg",
+    "stem": "Rolls__5d6_(2)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (3).jpg",
+    "stem": "Rolls__5d6_(3)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (4).jpg",
+    "stem": "Rolls__5d6_(4)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (5).jpg",
+    "stem": "Rolls__5d6_(5)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (6).jpg",
+    "stem": "Rolls__5d6_(6)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (7).jpg",
+    "stem": "Rolls__5d6_(7)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (8).jpg",
+    "stem": "Rolls__5d6_(8)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d6 (9).jpg",
+    "stem": "Rolls__5d6_(9)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (1).jpg",
+    "stem": "Rolls__5d8_(1)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (10).jpg",
+    "stem": "Rolls__5d8_(10)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (2).jpg",
+    "stem": "Rolls__5d8_(2)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (3).jpg",
+    "stem": "Rolls__5d8_(3)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (4).jpg",
+    "stem": "Rolls__5d8_(4)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (5).jpg",
+    "stem": "Rolls__5d8_(5)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (6).jpg",
+    "stem": "Rolls__5d8_(6)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (7).jpg",
+    "stem": "Rolls__5d8_(7)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (8).jpg",
+    "stem": "Rolls__5d8_(8)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/5d8 (9).jpg",
+    "stem": "Rolls__5d8_(9)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-143148.jpg",
+    "stem": "Rolls__New__20240916-143148",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-143204.jpg",
+    "stem": "Rolls__New__20240916-143204",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-143232.jpg",
+    "stem": "Rolls__New__20240916-143232",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-143253.jpg",
+    "stem": "Rolls__New__20240916-143253",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-143315.jpg",
+    "stem": "Rolls__New__20240916-143315",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-143509.jpg",
+    "stem": "Rolls__New__20240916-143509",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-143606.jpg",
+    "stem": "Rolls__New__20240916-143606",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-143635.jpg",
+    "stem": "Rolls__New__20240916-143635",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-151741.jpg",
+    "stem": "Rolls__New__20240916-151741",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240916-151751.jpg",
+    "stem": "Rolls__New__20240916-151751",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-114959.jpg",
+    "stem": "Rolls__New__20240918-114959",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-115024.jpg",
+    "stem": "Rolls__New__20240918-115024",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-115145.jpg",
+    "stem": "Rolls__New__20240918-115145",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-115929.jpg",
+    "stem": "Rolls__New__20240918-115929",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-120238.jpg",
+    "stem": "Rolls__New__20240918-120238",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-120313.jpg",
+    "stem": "Rolls__New__20240918-120313",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-120345.jpg",
+    "stem": "Rolls__New__20240918-120345",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-120405.jpg",
+    "stem": "Rolls__New__20240918-120405",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-120433.jpg",
+    "stem": "Rolls__New__20240918-120433",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-152508.jpg",
+    "stem": "Rolls__New__20240918-152508",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240918-190943.jpg",
+    "stem": "Rolls__New__20240918-190943",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-105658.jpg",
+    "stem": "Rolls__New__20240921-105658",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-105708.jpg",
+    "stem": "Rolls__New__20240921-105708",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-105716.jpg",
+    "stem": "Rolls__New__20240921-105716",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-105724.jpg",
+    "stem": "Rolls__New__20240921-105724",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110149.jpg",
+    "stem": "Rolls__New__20240921-110149",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110157.jpg",
+    "stem": "Rolls__New__20240921-110157",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110205.jpg",
+    "stem": "Rolls__New__20240921-110205",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110229.jpg",
+    "stem": "Rolls__New__20240921-110229",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110237.jpg",
+    "stem": "Rolls__New__20240921-110237",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110428.jpg",
+    "stem": "Rolls__New__20240921-110428",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110436.jpg",
+    "stem": "Rolls__New__20240921-110436",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110444.jpg",
+    "stem": "Rolls__New__20240921-110444",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110452.jpg",
+    "stem": "Rolls__New__20240921-110452",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110501.jpg",
+    "stem": "Rolls__New__20240921-110501",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110509.jpg",
+    "stem": "Rolls__New__20240921-110509",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110517.jpg",
+    "stem": "Rolls__New__20240921-110517",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110526.jpg",
+    "stem": "Rolls__New__20240921-110526",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110534.jpg",
+    "stem": "Rolls__New__20240921-110534",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110542.jpg",
+    "stem": "Rolls__New__20240921-110542",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110550.jpg",
+    "stem": "Rolls__New__20240921-110550",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110558.jpg",
+    "stem": "Rolls__New__20240921-110558",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110606.jpg",
+    "stem": "Rolls__New__20240921-110606",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110615.jpg",
+    "stem": "Rolls__New__20240921-110615",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110623.jpg",
+    "stem": "Rolls__New__20240921-110623",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110631.jpg",
+    "stem": "Rolls__New__20240921-110631",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110639.jpg",
+    "stem": "Rolls__New__20240921-110639",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110648.jpg",
+    "stem": "Rolls__New__20240921-110648",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110656.jpg",
+    "stem": "Rolls__New__20240921-110656",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110705.jpg",
+    "stem": "Rolls__New__20240921-110705",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110713.jpg",
+    "stem": "Rolls__New__20240921-110713",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110721.jpg",
+    "stem": "Rolls__New__20240921-110721",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110729.jpg",
+    "stem": "Rolls__New__20240921-110729",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240921-110738.jpg",
+    "stem": "Rolls__New__20240921-110738",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240922-103437.jpg",
+    "stem": "Rolls__New__20240922-103437",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-133607.jpg",
+    "stem": "Rolls__New__20240923-133607",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-133957.jpg",
+    "stem": "Rolls__New__20240923-133957",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-134824.jpg",
+    "stem": "Rolls__New__20240923-134824",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-135016.jpg",
+    "stem": "Rolls__New__20240923-135016",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-135900.jpg",
+    "stem": "Rolls__New__20240923-135900",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-140332.jpg",
+    "stem": "Rolls__New__20240923-140332",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 1,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-142231.jpg",
+    "stem": "Rolls__New__20240923-142231",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-142755.jpg",
+    "stem": "Rolls__New__20240923-142755",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-142855.jpg",
+    "stem": "Rolls__New__20240923-142855",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-143627.jpg",
+    "stem": "Rolls__New__20240923-143627",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-144000.jpg",
+    "stem": "Rolls__New__20240923-144000",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-145746.jpg",
+    "stem": "Rolls__New__20240923-145746",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-150227.jpg",
+    "stem": "Rolls__New__20240923-150227",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-150427.jpg",
+    "stem": "Rolls__New__20240923-150427",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-151041.jpg",
+    "stem": "Rolls__New__20240923-151041",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-151301.jpg",
+    "stem": "Rolls__New__20240923-151301",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-151341.jpg",
+    "stem": "Rolls__New__20240923-151341",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240923-151609.jpg",
+    "stem": "Rolls__New__20240923-151609",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240924-140510.jpg",
+    "stem": "Rolls__New__20240924-140510",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240924-153106.jpg",
+    "stem": "Rolls__New__20240924-153106",
+    "split": "Rolls/New",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/New/20240924-153228.jpg",
+    "stem": "Rolls__New__20240924-153228",
+    "split": "Rolls/New",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (1).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(1)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (2).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(2)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (3).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(3)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (4).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(4)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (5).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(5)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (6).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(6)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (7).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(7)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (8).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(8)",
+    "split": "Rolls/OLD",
+    "subset": "val",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/brightness d4d6d8d10d100d12d20 (9).jpg",
+    "stem": "Rolls__OLD__brightness_d4d6d8d10d100d12d20_(9)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (1).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(1)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (10).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(10)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (11).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(11)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (12).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(12)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (13).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(13)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (14).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(14)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (15).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(15)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (16).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(16)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (17).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(17)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (18).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(18)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (19).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(19)",
+    "split": "Rolls/OLD",
+    "subset": "val",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (2).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(2)",
+    "split": "Rolls/OLD",
+    "subset": "val",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (20).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(20)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (3).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(3)",
+    "split": "Rolls/OLD",
+    "subset": "val",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (4).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(4)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (5).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(5)",
+    "split": "Rolls/OLD",
+    "subset": "val",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (6).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(6)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (7).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(7)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (8).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(8)",
+    "split": "Rolls/OLD",
+    "subset": "val",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/d4d6d8d10d100d12 (9).jpg",
+    "stem": "Rolls__OLD__d4d6d8d10d100d12_(9)",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/OLD/edge d4.jpg",
+    "stem": "Rolls__OLD__edge_d4",
+    "split": "Rolls/OLD",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (1).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(1)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (10).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(10)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (11).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(11)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (12).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(12)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (13).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(13)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (14).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(14)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (15).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(15)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (16).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(16)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (17).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(17)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (18).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(18)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (19).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(19)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (2).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(2)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (20).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(20)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (21).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(21)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (22).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(22)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (23).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(23)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (24).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(24)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (25).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(25)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (26).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(26)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (27).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(27)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (28).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(28)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (29).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(29)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (3).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(3)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (30).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(30)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (31).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(31)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (32).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(32)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (33).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(33)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (34).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(34)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (35).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(35)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (36).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(36)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (37).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(37)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (38).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(38)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (39).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(39)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (4).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(4)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (40).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(40)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (41).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(41)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (42).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(42)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (43).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(43)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (44).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(44)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (45).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(45)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (46).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(46)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (47).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(47)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (48).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(48)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (49).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(49)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (5).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(5)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (50).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(50)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 6,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (6).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(6)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (7).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(7)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (8).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(8)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/d4d6d8d10d12d20d100 (9).jpg",
+    "stem": "Rolls__d4d6d8d10d12d20d100_(9)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 7,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (1).jpg",
+    "stem": "Rolls__stack_d6_(1)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (10).jpg",
+    "stem": "Rolls__stack_d6_(10)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (11).jpg",
+    "stem": "Rolls__stack_d6_(11)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (12).jpg",
+    "stem": "Rolls__stack_d6_(12)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (13).jpg",
+    "stem": "Rolls__stack_d6_(13)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (14).jpg",
+    "stem": "Rolls__stack_d6_(14)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (15).jpg",
+    "stem": "Rolls__stack_d6_(15)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (16).jpg",
+    "stem": "Rolls__stack_d6_(16)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (17).jpg",
+    "stem": "Rolls__stack_d6_(17)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (18).jpg",
+    "stem": "Rolls__stack_d6_(18)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (19).jpg",
+    "stem": "Rolls__stack_d6_(19)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (2).jpg",
+    "stem": "Rolls__stack_d6_(2)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (3).jpg",
+    "stem": "Rolls__stack_d6_(3)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (4).jpg",
+    "stem": "Rolls__stack_d6_(4)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (5).jpg",
+    "stem": "Rolls__stack_d6_(5)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (6).jpg",
+    "stem": "Rolls__stack_d6_(6)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (7).jpg",
+    "stem": "Rolls__stack_d6_(7)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (8).jpg",
+    "stem": "Rolls__stack_d6_(8)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d6 (9).jpg",
+    "stem": "Rolls__stack_d6_(9)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (1).jpg",
+    "stem": "Rolls__stack_d8_(1)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (10).jpg",
+    "stem": "Rolls__stack_d8_(10)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (11).jpg",
+    "stem": "Rolls__stack_d8_(11)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (2).jpg",
+    "stem": "Rolls__stack_d8_(2)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (3).jpg",
+    "stem": "Rolls__stack_d8_(3)",
+    "split": "Rolls",
+    "subset": "val",
+    "dice": 2,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (4).jpg",
+    "stem": "Rolls__stack_d8_(4)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (5).jpg",
+    "stem": "Rolls__stack_d8_(5)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 3,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (6).jpg",
+    "stem": "Rolls__stack_d8_(6)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (7).jpg",
+    "stem": "Rolls__stack_d8_(7)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (8).jpg",
+    "stem": "Rolls__stack_d8_(8)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 5,
+    "width": 2592,
+    "height": 1944
+  },
+  {
+    "path": "Rolls/stack d8 (9).jpg",
+    "stem": "Rolls__stack_d8_(9)",
+    "split": "Rolls",
+    "subset": "train",
+    "dice": 4,
+    "width": 2592,
+    "height": 1944
+  }
+]

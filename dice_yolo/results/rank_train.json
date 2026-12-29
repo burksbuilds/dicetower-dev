@@ -1,0 +1,12 @@
+{
+  "task": "rank",
+  "best_weights": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_yolo\\runs\\rank\\weights\\best.pt",
+  "onnx": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_yolo\\results\\rank\\best.onnx",
+  "epochs": 60,
+  "imgsz": 640,
+  "device": "cuda",
+  "artifacts": {
+    "best.onnx": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_yolo\\results\\rank\\best.onnx",
+    "results.csv": "C:\\Users\\aburks\\dev\\burksbuilds\\dicetower\\dicetower-dev\\dice_yolo\\results\\rank\\results.csv"
+  }
+}
